@@ -1,7 +1,7 @@
 User
-* First name * (text)
-* Middle name (text)
-* Last name * (text)
+* [x] First name * (text)
+* [x] Middle name (text)
+* [x] Last name * (text)
 * Country * (dropdown)
 * language * (dropdown)
 * Birthdate * (calendar)
