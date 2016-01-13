@@ -22,7 +22,7 @@ User
 * Confirm Password * (password)
 * Security Question 1 * (text)
 * Security Answer 1 * (text)
-* Captcha Image Verification * (captcha)
+* [x] Captcha Image Verification * (captcha)
 * Privacy Statement * (link to modal with with agree/decline buttons)
 * Student (checkbox) - Declaration (link to modal with with agree/decline buttons)
 * Proctor (checkbox) - Proctor Agreement (link to modal with with agree/decline buttons)
