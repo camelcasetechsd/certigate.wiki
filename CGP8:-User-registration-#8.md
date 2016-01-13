@@ -32,7 +32,7 @@ User
 
 
 Data :
-* All Types of users’ roles should be added through phinx seeds
+* [x] All Types of users’ roles should be added through phinx seeds
 
 View :
 * Admin should view CRUD with admin role available as a choice
