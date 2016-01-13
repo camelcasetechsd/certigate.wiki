@@ -41,4 +41,4 @@ View :
 
 Nice To Have :
 * Use specific Validations for each data type
-* USe nationality instead of country name
+* Use nationality instead of country name
