@@ -54,9 +54,6 @@
   * query page by menu path
   * use title and body in already made view with div classes to help designers
 
- 34 h elapsed so far
-
-
 * Unit Test :
   * PageController :
     * Create/Edit/Delete/List page with menu item
@@ -72,3 +69,5 @@
  * Menu item can direct to existing action view instead of static page iff route exists
  * Menu item created through page, instead of two steps creation
  * In case primary menu will be loaded in backend, then db changes in CMS module should flush cached data on the spot
+
+ 35 h elapsed so far
