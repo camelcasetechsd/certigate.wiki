@@ -38,6 +38,7 @@ View :
 * Admin should view CRUD with admin role available as a choice
 * Anonymous User can access create user
 * Logged in User - Non-Admin - can access edit user without viewing Admin role in roles choices
+* Logged in User - Non-Admin - can not access edit user for other users
 
 Nice To Have :
 * Use specific Validations for each data type
