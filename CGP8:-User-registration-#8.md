@@ -43,3 +43,5 @@ View :
 Nice To Have :
 * Use specific Validations for each data type
 * Use nationality instead of country name
+
+###  15 h elapsed so far
