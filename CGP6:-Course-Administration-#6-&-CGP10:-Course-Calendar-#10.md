@@ -26,6 +26,7 @@ The table mainly contains brief about the course
 * End Date
 * More link
 * Enroll link
+
 By clicking more link
 A complete description of the course slides below the record. 
 
