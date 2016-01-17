@@ -23,6 +23,7 @@ User
 * [x] Security Question 1 * (text)
 * [x] Security Answer 1 * (text)
 * [x] Captcha Image Verification * (captcha)
+* [x] Roles which appears as multi-checkboxes *
 * [x] Privacy Statement * (link to modal with with agree/decline buttons)
 * [x] Student (checkbox) - Declaration (link to modal with with agree/decline buttons)
 * [x] Proctor (checkbox) - Proctor Agreement (link to modal with with agree/decline buttons)
