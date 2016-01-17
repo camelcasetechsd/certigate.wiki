@@ -33,6 +33,7 @@ User
 
 Data :
 * [x] All Types of users’ roles should be added through phinx seeds
+* [x] User should have unique username and email
 
 View :
 * [x] Admin should view CRUD with admin role available as a choice
@@ -43,5 +44,6 @@ View :
 Nice To Have :
 * Use specific Validations for each data type
 * Use nationality instead of country name
+* Password strength should be measured and force it being strong
 
 ###  15 h elapsed so far
