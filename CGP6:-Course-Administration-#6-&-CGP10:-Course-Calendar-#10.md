@@ -1,10 +1,7 @@
 Administration Introduction
 * The courses can be created by portal admin or by Team Manager (ATP)
-* The course is accessed by Student, ATP, ATC, CI (certified instructor)
 * Only ATP and Portal Admin No. can see the Student No. field & capacity
-* The Student, ATP, ATC and Portal Admin can enroll themselves to the courses [no instructor or proctor]
-* The course enrollment is disabled once the Course Capacity = Student No.
-* The admin must approve the course
+* Status is not approved if created by ATP
 
 Course Fields
 * Course Name
@@ -19,9 +16,8 @@ Course Fields
 * duration
 
 Calendar Introduction
-* Course calendar is a table that shows the courses added by ATPs
-* Only approved courses are displayed
-
+* The course is accessed by Student, ATP, ATC, CI (certified instructor)
+ 
 The table mainly contains brief about the course 
 * Course name
 * Course brief
@@ -31,6 +27,13 @@ The table mainly contains brief about the course
 * Enroll link
 By clicking more link
 A complete description of the course slides below the record. 
+
+Enroll
+* The Student, ATP, ATC and Portal Admin can enroll themselves to the courses [no instructor or proctor]
+* The course enrollment is disabled once the Course Capacity = Student No.
+
+Delayed Till Admin-Approval is ready:
+* Course calendar is a table that shows the courses added by ATPs, Only approved courses are displayed
 
 Nice to have:
 *  calendar is sortable table of courses without student number [current enrolled] and capacity [max. students number]
