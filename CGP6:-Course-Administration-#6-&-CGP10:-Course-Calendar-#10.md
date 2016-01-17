@@ -2,6 +2,7 @@ Administration Introduction
 * The courses can be created by portal admin or by Team Manager (ATP)
 * Only ATP and Portal Admin No. can see the Student No. field & capacity
 * Status is not approved if created by ATP
+* Status is editable by admin only
 
 Course Fields
 * Course Name
