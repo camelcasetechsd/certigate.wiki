@@ -17,7 +17,7 @@ Course Fields
 * [x] duration
 
 Calendar Introduction
-* The course is accessed by Student, ATP, ATC, CI (certified instructor)
+* [x] The course is accessed by Student, ATP, ATC, CI (certified instructor)
  
 The table mainly contains brief about the course 
 * [x] Course name
@@ -31,7 +31,7 @@ The table mainly contains brief about the course
 A complete description of the course slides below the record. 
 
 Enroll
-* The Student, ATP, ATC and Portal Admin can enroll themselves to the courses [no instructor or proctor]
+* [x] The Student, ATP, ATC and Portal Admin can enroll themselves to the courses [no instructor or proctor]
 * [x] The course enrollment is disabled once the Course Capacity = Student No.
 
 Delayed Till Admin-Approval is ready:
