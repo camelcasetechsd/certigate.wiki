@@ -33,6 +33,10 @@ A complete description of the course slides below the record.
 Enroll
 * [x] The Student, ATP, ATC and Portal Admin can enroll themselves to the courses [no instructor or proctor]
 * [x] The course enrollment is disabled once the Course Capacity = Student No.
+* Associate users with courses through many to many relation
+* Enroll should increment students number, throw exception if capacity is already reached
+* Enroll should create association between user and course
+* Leave action should clear the association and decrements students number
 
 Delayed Till Admin-Approval is ready:
 * Course calendar is a table that shows the courses added by ATPs, Only approved courses are displayed
