@@ -5,34 +5,34 @@ Administration Introduction
 * Status is editable by admin only
 
 Course Fields
-* Course Name
-* Course Start Date
-* Course End Date
-* Course Capacity
-* Students No. ( number of students enrolled to that course)
-* ATP Name
-* AI Name
-* Course Brief
-* time
-* duration
+* [x] Course Name
+* [x] Course Start Date
+* [x] Course End Date
+* [x] Course Capacity
+* [x] Students No. ( number of students enrolled to that course)
+* [x] ATP Name
+* [x] AI Name
+* [x] Course Brief
+* [x] time
+* [x] duration
 
 Calendar Introduction
 * The course is accessed by Student, ATP, ATC, CI (certified instructor)
  
 The table mainly contains brief about the course 
-* Course name
-* Course brief
-* Start Date
-* End Date
-* More link
-* Enroll link
+* [x] Course name
+* [x] Course brief
+* [x] Start Date
+* [x] End Date
+* [x] More link
+* [x] Enroll link
 
-By clicking more link
+* [x] By clicking more link
 A complete description of the course slides below the record. 
 
 Enroll
 * The Student, ATP, ATC and Portal Admin can enroll themselves to the courses [no instructor or proctor]
-* The course enrollment is disabled once the Course Capacity = Student No.
+* [x] The course enrollment is disabled once the Course Capacity = Student No.
 
 Delayed Till Admin-Approval is ready:
 * Course calendar is a table that shows the courses added by ATPs, Only approved courses are displayed
