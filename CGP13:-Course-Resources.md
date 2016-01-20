@@ -1,12 +1,12 @@
 Resources entity:
-* type [Presentations, Activities or Exams] text*
-* name text*
-* path array*
-* course Course*
-* status int*
+* [x] type [Presentations, Activities or Exams] text*
+* [x] name text*
+* [x] path array*
+* [x] course Course*
+* [x] status int*
 
 Course entity:
-* resources one to many
+* [x] resources one to many
 
 View:
 * Courses list
