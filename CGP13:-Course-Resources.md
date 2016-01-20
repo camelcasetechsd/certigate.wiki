@@ -10,9 +10,9 @@ Course entity:
 
 View:
 * Courses list
- * link for resources with course id passed
+ * [x] link for resources with course id passed
 * Static Admin menu
- * resources for all courses
+ * [x] resources for all courses
 * Resources CRUD
  * List resources 
     * filtered by course id or not
@@ -31,8 +31,8 @@ View:
  * Resources are accessed via course resources relation
 
 ACL:
-* resources list per course is accessible by ATP
-* resources list is not accessible by ATP
+* [x] resources list per course is accessible by ATP
+* [x] resources list is not accessible by ATP
 * ATP can access resources CRUD other actions
 
 Old Data:
