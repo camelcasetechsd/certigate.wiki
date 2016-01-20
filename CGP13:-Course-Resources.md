@@ -19,6 +19,7 @@ View:
     * delete only accessible by admin
     * name is a downloadable link
     * original file path is not visible to user
+    * download action need to access resource instead of course to get file path
  * Create:
     * Add more/ remove js functionality need to be supported
     * Status is not seen by ATP, not approved is set
