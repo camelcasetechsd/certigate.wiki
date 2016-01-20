@@ -3,6 +3,7 @@ Administration Introduction
 * [x] Only ATP and Portal Admin No. can see the Student No. field & capacity
 * [x] Status is not approved if created by ATP
 * [x] Status is editable by admin only
+* Status is as it is if edited by ATP
 
 Course Fields
 * [x] Course Name
@@ -40,7 +41,6 @@ Enroll
 
 Delayed Till Admin-Approval is ready:
 * [x] Course calendar is a table that shows the courses added by ATPs, Only approved courses are displayed
-* Not approved courses should have approved version appear in course calendar
 
 Nice to have:
 *  calendar is sortable table of courses without student number [current enrolled] and capacity [max. students number]
