@@ -39,7 +39,8 @@ Enroll
 * [x] Leave action should clear the association and decrements students number
 
 Delayed Till Admin-Approval is ready:
-* Course calendar is a table that shows the courses added by ATPs, Only approved courses are displayed
+* [x] Course calendar is a table that shows the courses added by ATPs, Only approved courses are displayed
+* Not approved courses should have approved version appear in course calendar
 
 Nice to have:
 *  calendar is sortable table of courses without student number [current enrolled] and capacity [max. students number]
