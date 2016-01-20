@@ -45,3 +45,4 @@ Delayed Till Admin-Approval is ready:
 Nice to have:
 *  calendar is sortable table of courses without student number [current enrolled] and capacity [max. students number]
 *  course brief appear under table row expanding the row a bit to include the paragraph
+*  ATP view only the courses he created 
