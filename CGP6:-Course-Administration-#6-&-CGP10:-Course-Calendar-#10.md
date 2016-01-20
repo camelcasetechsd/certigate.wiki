@@ -3,7 +3,7 @@ Administration Introduction
 * [x] Only ATP and Portal Admin No. can see the Student No. field & capacity
 * [x] Status is not approved if created by ATP
 * [x] Status is editable by admin only
-* Status is as it is if edited by ATP
+* [x] Status is as it is if edited by ATP
 
 Course Fields
 * [x] Course Name
