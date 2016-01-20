@@ -35,6 +35,9 @@ ACL:
 * resources list is not accessible by ATP
 * ATP can access resources CRUD other actions
 
+Old Data:
+* Remove entity/ controller/ form/ views old changes
+
 Nice to have
 * weight field to order resources by
 * courses selector in resources list
