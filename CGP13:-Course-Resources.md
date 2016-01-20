@@ -1,16 +1,40 @@
+Resources entity:
+* type [Presentations, Activities or Exams] text*
+* name text*
+* path array*
+* course Course*
+* status int*
+
 Course entity:
+* resources one to many
 
-1. [x] Presentations [array field]
-  - [x] Presentations support multiple file upload
+View:
+* Courses list
+ * link for resources with course id passed
+* Static Admin menu
+ * resources for all courses
+* Resources CRUD
+ * List resources 
+  * filtered by course id or not
+  * delete only accessible by admin
+  * name is a downloadable link
+  * original file path is not visible to user
+ * Create:
+  * Add more/ remove js functionality need to be supported
+  * Status is not seen by ATP, not approved is set
+ * Edit:
+  * Status is kept as is if by ATP
+  * only current record is edited [no add more/ remove here]
+* Course Calendar More:
+ * Resources available for logged in users with granted access to course calendar
+ * Not enrolled students can neither view nor download resources
+ * Resources are accessed via course resources relation
 
-2. [x] Activities [array field]
+ACL:
+* resources list per course is accessible by ATP
+* resources list is not accessible by ATP
+* ATP can access resources CRUD other actions
 
-3. [x] Exams [array field]
-
-Course CRUD:
-* [x] Admin or ATP can attach those resources
-
-Course view:
-* [x] Resources available for logged in users with granted access to course calendar
-* [x] Not enrolled students can neither view nor download resources
-* [x] Resources are downloadable, however original file path is not visible to user
+Nice to have
+* weight field to order resources by
+* courses selector in resources list
