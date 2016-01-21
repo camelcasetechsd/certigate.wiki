@@ -22,7 +22,7 @@ View:
     * [x] download action need to access resource instead of course to get file path
     * [x] Inactive rows are red
  * Create:
-    * Add more/ remove js functionality need to be supported
+    * [x] Add more/ remove js functionality need to be supported
     * [x] Status is not seen by ATP, not approved is set
  * Edit:
     * [x] Status is kept as is if by ATP
