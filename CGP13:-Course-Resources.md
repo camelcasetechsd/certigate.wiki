@@ -26,6 +26,8 @@ View:
  * Edit:
     * [x] Status is kept as is if by ATP
     * [x] only current record is edited [no add more/ remove here]
+ * Delete:
+    * Delete file physical and delete entity
 * Course Calendar More:
  * [x] Resources available for logged in users with granted access to course calendar
  * [x] Not enrolled students can neither view nor download resources
