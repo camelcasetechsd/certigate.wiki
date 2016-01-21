@@ -48,3 +48,4 @@ Course CRUD:
 Nice to have
 * weight field to order resources by
 * courses selector in resources list
+* file deleted should be moved to trash dir, which will be freed every set of days '30 for instance'
