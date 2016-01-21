@@ -5,6 +5,11 @@ Administration Introduction
 * [x] Status is editable by admin only
 * [x] Status is as it is if edited by ATP
 
+CRUD:
+* Inactive rows are red
+* Edit/ List for ATP must be his ATP
+* Create should list current ATPs for logged in ATP only
+
 Course Fields
 * [x] Course Name
 * [x] Course Start Date
