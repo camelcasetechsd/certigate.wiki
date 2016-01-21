@@ -20,6 +20,7 @@ View:
     * [x] name is a downloadable link
     * [x] original file path is not visible to user
     * [x] download action need to access resource instead of course to get file path
+    * Inactive rows are red
  * Create:
     * Add more/ remove js functionality need to be supported
     * [x] Status is not seen by ATP, not approved is set
@@ -40,10 +41,6 @@ ACL:
 
 Old Data:
 * Remove entity/ controller/ form/ views old changes
-
-Course CRUD:
-* Edit/ List for ATP must be his ATP
-* Create should list current ATPs for logged in ATP only
 
 Nice to have
 * weight field to order resources by
