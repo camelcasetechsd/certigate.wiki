@@ -20,7 +20,7 @@ View:
     * [x] name is a downloadable link
     * [x] original file path is not visible to user
     * [x] download action need to access resource instead of course to get file path
-    * Inactive rows are red
+    * [x] Inactive rows are red
  * Create:
     * Add more/ remove js functionality need to be supported
     * [x] Status is not seen by ATP, not approved is set
@@ -28,7 +28,7 @@ View:
     * [x] Status is kept as is if by ATP
     * [x] only current record is edited [no add more/ remove here]
  * Delete:
-    * Delete file physical and delete entity
+    * [x] Delete file physical and delete entity
 * Course Calendar More:
  * [x] Resources available for logged in users with granted access to course calendar
  * [x] Not enrolled students can neither view nor download resources
