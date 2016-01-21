@@ -6,7 +6,7 @@ Administration Introduction
 * [x] Status is as it is if edited by ATP
 
 CRUD:
-* Inactive rows are red
+* [x] Inactive rows are red
 * Edit/ List for ATP must be his ATP
 * Create should list current ATPs for logged in ATP only
 
