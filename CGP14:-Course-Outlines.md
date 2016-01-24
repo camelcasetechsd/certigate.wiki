@@ -1,9 +1,9 @@
 Data:
 * New Outline entity
- * Title string field
- * Duration int field in minutes
+ * [x] Title string field
+ * [x] Duration int field in minutes
 
 View:
-* More page would display course outlines
-* Edit/ Create would display editable course outlines
-* Add or remove outline should be supported in CRUD
+* [x] More page would display course outlines
+* [x] Edit/ Create would display editable course outlines
+* [x] Add or remove outline should be supported in CRUD
