@@ -7,7 +7,7 @@ Administration Introduction
 
 CRUD:
 * [x] Inactive rows are red
-* Edit/ List for ATP must be his ATP
+* [x] Edit/ List for training manager must be his ATP
 * [x] Create/ Edit should list current ATPs for logged in ATP only
 
 Course Fields
