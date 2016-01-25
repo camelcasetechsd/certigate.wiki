@@ -1,238 +1,58 @@
-| Module Name  | Route Name  | Route Value | Controller | Action |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| defaultModule  | home  | /  | IndexController | indexAction |
-| defaultModule  | defaultSign  | /sign[/:action]  | SignController | N/A |
-| defaultModule  | noaccess  | /noaccess  | ErrorController | noaccess |
-| CMS  | cmsPage  | /cms/page[/:action]  | PageController | N/A |
-| CMS  | cmsPageHistory  | /cms/page/history/:id  | PageController | historyAction |
-| CMS  | cmsPageEdit  | /cms/page/edit/:id  | PageController | editAction |
-| CMS  | cmsPageDelete  | /cms/page/delete/:id  | PageController | deleteAction |
-| CMS  | cmsMenu  | /cms/menu[/:action]  | MenuController | N/A |
-| CMS  | cmsMenuEdit  | /cms/menu/edit/:id  | MenuController | editAction |
-| CMS  | cmsMenuDelete  | /cms/menu/delete/:id  | MenuController | deleteAction |
-| CMS  | cmsMenuItem  | /cms/menuitem[/:action]  | MenuItemController | N/A |
-| CMS  | cmsMenuItemEdit  | /cms/menuitem/edit/:id  | MenuItemController | editAction |
-| CMS  | cmsMenuItemDelete  | /cms/menuitem/delete/:id  | MenuItemController | deleteAction |
-
-routes.users.type = "Zend\Mvc\Router\Http\Segment"
-routes.users.options.route = "/users[/:action]"
-routes.users.options.defaults.controller = "Users\Controller\Index"
-routes.users.options.defaults.action = "index"
-routes.users.options.constraints.action = "[a-zA-Z][a-zA-Z0-9_-]*"
-routes.userEdit.type = "Zend\Mvc\Router\Http\Segment"
-routes.userEdit.options.route = "/users/edit/:id"
-routes.userEdit.options.defaults.controller = "Users\Controller\Index"
-routes.userEdit.options.defaults.action = "edit"
-routes.userEdit.options.constraints.id = "[0-9]+"
-routes.userCreate.type = "Zend\Mvc\Router\Http\Segment"
-routes.userCreate.options.route = "/users/new"
-routes.userCreate.options.defaults.controller = "Users\Controller\Index"
-routes.userCreate.options.defaults.action = "new"
-routes.userDelete.type = "Zend\Mvc\Router\Http\Segment"
-routes.userDelete.options.route = "/users/delete/:id"
-routes.userDelete.options.defaults.controller = "Users\Controller\Index"
-routes.userDelete.options.defaults.action = "delete"
-routes.userDelete.options.constraints.id = "[0-9]+"
-routes.roles.type = "Zend\Mvc\Router\Http\Segment"
-routes.roles.options.route = "/roles[/:action]"
-routes.roles.options.defaults.controller = "Users\Controller\Roles"
-routes.roles.options.defaults.action = "index"
-routes.roles.options.constraints.action = "[a-zA-Z][a-zA-Z0-9_-]*"
-routes.rolesEdit.type = "Zend\Mvc\Router\Http\Segment"
-routes.rolesEdit.options.route = "/roles/edit/:id"
-routes.rolesEdit.options.defaults.controller = "Users\Controller\Roles"
-routes.rolesEdit.options.defaults.action = "edit"
-routes.rolesEdit.options.constraints.id = "[0-9]+"
-routes.rolesDelete.type = "Zend\Mvc\Router\Http\Segment"
-routes.rolesDelete.options.route = "/roles/delete/:id"
-routes.rolesDelete.options.defaults.controller = "Users\Controller\Roles"
-routes.rolesDelete.options.defaults.action = "delete"
-routes.rolesDelete.options.constraints.id = "[0-9]+"
-routes.rolesPrivileges.type = "Zend\Mvc\Router\Http\Segment"
-routes.rolesPrivileges.options.route = "/roles/privileges/:id"
-routes.rolesPrivileges.options.defaults.controller = "Users\Controller\Roles"
-routes.rolesPrivileges.options.defaults.action = "privileges"
-routes.rolesPrivileges.options.constraints.id = "[0-9]+"
-routes.los-i18n.type = "Segment"
-routes.los-i18n.options.route = "[/:lang]"
-routes.los-i18n.options.constraints.lang = "[a-z]{2}(_[A-Z]{2})?"
-routes.los-i18n.options.defaults.__NAMESPACE__ = "LosI18n\Controller"
-routes.los-i18n.options.defaults.controller = "Index"
-routes.los-i18n.options.defaults.action = "index"
-routes.los-i18n.options.defaults.lang = "pt_BR"
-routes.los-i18n.may_terminate = true
-routes.org_type.type = "Zend\Mvc\Router\Http\Segment"
-routes.org_type.options.route = "/organizations/type"
-routes.org_type.options.defaults.controller = "Organizations\Controller\Organizations"
-routes.org_type.options.defaults.action = "type"
-routes.list_atp_orgs.type = "Zend\Mvc\Router\Http\Segment"
-routes.list_atp_orgs.options.route = "/organizations/atps"
-routes.list_atp_orgs.options.defaults.controller = "Organizations\Controller\Organizations"
-routes.list_atp_orgs.options.defaults.action = "atps"
-routes.list_atc_orgs.type = "Zend\Mvc\Router\Http\Segment"
-routes.list_atc_orgs.options.route = "/organizations/atcs"
-routes.list_atc_orgs.options.defaults.controller = "Organizations\Controller\Organizations"
-routes.list_atc_orgs.options.defaults.action = "atcs"
-routes.more.type = "Zend\Mvc\Router\Http\Segment"
-routes.more.options.route = "/organizations/more[/:id]"
-routes.more.options.defaults.controller = "Organizations\Controller\Organizations"
-routes.more.options.defaults.action = "more"
-routes.more.options.constraints.id = "[0-9]*"
-routes.new_org.type = "Zend\Mvc\Router\Http\Segment"
-routes.new_org.options.route = "/organizations/new"
-routes.new_org.options.defaults.controller = "Organizations\Controller\Organizations"
-routes.new_org.options.defaults.action = "new"
-routes.edit_org.type = "Zend\Mvc\Router\Http\Segment"
-routes.edit_org.options.route = "/organizations/edit[/:id]"
-routes.edit_org.options.defaults.controller = "Organizations\Controller\Organizations"
-routes.edit_org.options.defaults.action = "edit"
-routes.edit_org.options.constraints.id = "[0-9]*"
-routes.delete_org.type = "Zend\Mvc\Router\Http\Segment"
-routes.delete_org.options.route = "/organizations/delete[/:id]"
-routes.delete_org.options.defaults.controller = "Organizations\Controller\Organizations"
-routes.delete_org.options.defaults.action = "delete"
-routes.delete_org.options.constraints.id = "[0-9]*"
-routes.resources.type = "Zend\Mvc\Router\Http\Segment"
-routes.resources.options.route = "/resources[/:action]"
-routes.resources.options.defaults.controller = "Courses\Controller\Resource"
-routes.resources.options.defaults.action = "index"
-routes.resources.options.constraints.action = "[^(false|true)][a-zA-Z][a-zA-Z0-9_-]*"
-routes.resourcesList.type = "Zend\Mvc\Router\Http\Segment"
-routes.resourcesList.options.route = "/resources[/:processResult]"
-routes.resourcesList.options.defaults.controller = "Courses\Controller\Resource"
-routes.resourcesList.options.defaults.action = "index"
-routes.resourcesList.options.constraints.processResult = "(false|true)"
-routes.resourcesListPerCourse.type = "Zend\Mvc\Router\Http\Segment"
-routes.resourcesListPerCourse.options.route = "/resources/:courseId[/:processResult]"
-routes.resourcesListPerCourse.options.defaults.controller = "Courses\Controller\Resource"
-routes.resourcesListPerCourse.options.defaults.action = "index"
-routes.resourcesListPerCourse.options.constraints.courseId = "[0-9]+"
-routes.resourcesListPerCourse.options.constraints.processResult = "(false|true)"
-routes.resourcesNewPerCourse.type = "Zend\Mvc\Router\Http\Segment"
-routes.resourcesNewPerCourse.options.route = "/resources/new/:courseId"
-routes.resourcesNewPerCourse.options.defaults.controller = "Courses\Controller\Resource"
-routes.resourcesNewPerCourse.options.defaults.action = "new"
-routes.resourcesNewPerCourse.options.constraints.courseId = "[0-9]+"
-routes.resourcesEdit.type = "Zend\Mvc\Router\Http\Segment"
-routes.resourcesEdit.options.route = "/resources/edit/:id"
-routes.resourcesEdit.options.defaults.controller = "Courses\Controller\Resource"
-routes.resourcesEdit.options.defaults.action = "edit"
-routes.resourcesEdit.options.constraints.id = "[0-9]+"
-routes.resourcesEditPerCourse.type = "Zend\Mvc\Router\Http\Segment"
-routes.resourcesEditPerCourse.options.route = "/resources/edit/:id/:courseId"
-routes.resourcesEditPerCourse.options.defaults.controller = "Courses\Controller\Resource"
-routes.resourcesEditPerCourse.options.defaults.action = "edit"
-routes.resourcesEditPerCourse.options.constraints.id = "[0-9]+"
-routes.resourcesEditPerCourse.options.constraints.courseId = "[0-9]+"
-routes.resourcesDelete.type = "Zend\Mvc\Router\Http\Segment"
-routes.resourcesDelete.options.route = "/resources/delete/:id"
-routes.resourcesDelete.options.defaults.controller = "Courses\Controller\Resource"
-routes.resourcesDelete.options.defaults.action = "delete"
-routes.resourcesDelete.options.constraints.id = "[0-9]+"
-routes.resourcesDeletePerCourse.type = "Zend\Mvc\Router\Http\Segment"
-routes.resourcesDeletePerCourse.options.route = "/resources/delete/:id/:courseId"
-routes.resourcesDeletePerCourse.options.defaults.controller = "Courses\Controller\Resource"
-routes.resourcesDeletePerCourse.options.defaults.action = "delete"
-routes.resourcesDeletePerCourse.options.constraints.id = "[0-9]+"
-routes.resourcesDeletePerCourse.options.constraints.courseId = "[0-9]+"
-routes.resourcesResourceDownload.type = "Zend\Mvc\Router\Http\Segment"
-routes.resourcesResourceDownload.options.route = "/resources/download/:id"
-routes.resourcesResourceDownload.options.defaults.controller = "Courses\Controller\Resource"
-routes.resourcesResourceDownload.options.defaults.action = "download"
-routes.resourcesResourceDownload.options.constraints.id = "[0-9]+"
-routes.courses.type = "Zend\Mvc\Router\Http\Segment"
-routes.courses.options.route = "/courses[/:action]"
-routes.courses.options.defaults.controller = "Courses\Controller\Course"
-routes.courses.options.defaults.action = "index"
-routes.courses.options.constraints.action = "[a-zA-Z][a-zA-Z0-9_-]*"
-routes.coursesCalendar.type = "Zend\Mvc\Router\Http\Segment"
-routes.coursesCalendar.options.route = "/courses/calendar"
-routes.coursesCalendar.options.defaults.controller = "Courses\Controller\Course"
-routes.coursesCalendar.options.defaults.action = "calendar"
-routes.coursesMore.type = "Zend\Mvc\Router\Http\Segment"
-routes.coursesMore.options.route = "/courses/more/:id"
-routes.coursesMore.options.defaults.controller = "Courses\Controller\Course"
-routes.coursesMore.options.defaults.action = "more"
-routes.coursesMore.options.constraints.id = "[0-9]+"
-routes.coursesEnroll.type = "Zend\Mvc\Router\Http\Segment"
-routes.coursesEnroll.options.route = "/courses/enroll/:id"
-routes.coursesEnroll.options.defaults.controller = "Courses\Controller\Course"
-routes.coursesEnroll.options.defaults.action = "enroll"
-routes.coursesEnroll.options.constraints.id = "[0-9]+"
-routes.coursesLeave.type = "Zend\Mvc\Router\Http\Segment"
-routes.coursesLeave.options.route = "/courses/leave/:id"
-routes.coursesLeave.options.defaults.controller = "Courses\Controller\Course"
-routes.coursesLeave.options.defaults.action = "leave"
-routes.coursesLeave.options.constraints.id = "[0-9]+"
-routes.coursesEdit.type = "Zend\Mvc\Router\Http\Segment"
-routes.coursesEdit.options.route = "/courses/edit/:id"
-routes.coursesEdit.options.defaults.controller = "Courses\Controller\Course"
-routes.coursesEdit.options.defaults.action = "edit"
-routes.coursesEdit.options.constraints.id = "[0-9]+"
-routes.coursesDelete.type = "Zend\Mvc\Router\Http\Segment"
-routes.coursesDelete.options.route = "/courses/delete/:id"
-routes.coursesDelete.options.defaults.controller = "Courses\Controller\Course"
-routes.coursesDelete.options.defaults.action = "delete"
-routes.coursesDelete.options.constraints.id = "[0-9]+"
-routes.coursesListPerTrainingManager.type = "Zend\Mvc\Router\Http\Segment"
-routes.coursesListPerTrainingManager.options.route = "/courses/:trainingManagerId"
-routes.coursesListPerTrainingManager.options.defaults.controller = "Courses\Controller\Course"
-routes.coursesListPerTrainingManager.options.defaults.action = "index"
-routes.coursesListPerTrainingManager.options.constraints.trainingManagerId = "[0-9]+"
-routes.coursesNewPerTrainingManager.type = "Zend\Mvc\Router\Http\Segment"
-routes.coursesNewPerTrainingManager.options.route = "/courses/new/:trainingManagerId"
-routes.coursesNewPerTrainingManager.options.defaults.controller = "Courses\Controller\Course"
-routes.coursesNewPerTrainingManager.options.defaults.action = "new"
-routes.coursesNewPerTrainingManager.options.constraints.trainingManagerId = "[0-9]+"
-routes.coursesEditPerTrainingManager.type = "Zend\Mvc\Router\Http\Segment"
-routes.coursesEditPerTrainingManager.options.route = "/courses/edit/:id/:trainingManagerId"
-routes.coursesEditPerTrainingManager.options.defaults.controller = "Courses\Controller\Course"
-routes.coursesEditPerTrainingManager.options.defaults.action = "edit"
-routes.coursesEditPerTrainingManager.options.constraints.id = "[0-9]+"
-routes.coursesEditPerTrainingManager.options.constraints.trainingManagerId = "[0-9]+"
-routes.EvTemplates.type = "Zend\Mvc\Router\Http\Literal"
-routes.EvTemplates.options.route = "/courses/ev-templates"
-routes.EvTemplates.options.defaults.controller = "Courses\Controller\Course"
-routes.EvTemplates.options.defaults.action = "evTemplates"
-routes.newEvTemplate.type = "Zend\Mvc\Router\Http\Literal"
-routes.newEvTemplate.options.route = "/courses/ev-templates/new"
-routes.newEvTemplate.options.defaults.controller = "Courses\Controller\Course"
-routes.newEvTemplate.options.defaults.action = "newEvTemplate"
-routes.editEvTemplate.type = "Zend\Mvc\Router\Http\Segment"
-routes.editEvTemplate.options.route = "/courses/ev-templates/edit[/:id]"
-routes.editEvTemplate.options.defaults.controller = "Courses\Controller\Course"
-routes.editEvTemplate.options.defaults.action = "editEvTemplate"
-routes.editEvTemplate.options.constraints.evalId = "[0-9]+"
-routes.editEvTemplate.options.constraints.courseId = "[0-9]+"
-routes.courseEvaluations.type = "Zend\Mvc\Router\Http\Segment"
-routes.courseEvaluations.options.route = "/courses/evaluation[/:courseId]"
-routes.courseEvaluations.options.defaults.controller = "Courses\Controller\Course"
-routes.courseEvaluations.options.defaults.action = "evaluation"
-routes.courseEvaluations.options.constraints.courseId = "[0-9]+"
-routes.newCourseEvaluation.type = "Zend\Mvc\Router\Http\Segment"
-routes.newCourseEvaluation.options.route = "/courses/evaluation/new[/:courseId]"
-routes.newCourseEvaluation.options.defaults.controller = "Courses\Controller\Course"
-routes.newCourseEvaluation.options.defaults.action = "newEvaluation"
-routes.newCourseEvaluation.options.constraints.courseId = "[0-9]+"
-routes.editCourseEvaluation.type = "Zend\Mvc\Router\Http\Segment"
-routes.editCourseEvaluation.options.route = "/courses/evaluation/edit[/:courseId]"
-routes.editCourseEvaluation.options.defaults.controller = "Courses\Controller\Course"
-routes.editCourseEvaluation.options.defaults.action = "editEvaluation"
-routes.editCourseEvaluation.options.constraints.courseId = "[0-9]+"
-routes.versioningVersion.type = "Zend\Mvc\Router\Http\Segment"
-routes.versioningVersion.options.route = "/version[/:action]"
-routes.versioningVersion.options.defaults.controller = "Versioning\Controller\Version"
-routes.versioningVersion.options.defaults.action = "index"
-routes.versioningVersion.options.constraints.action = "[a-zA-Z][a-zA-Z0-9_-]*"
-routes.versioningRestore.type = "Zend\Mvc\Router\Http\Segment"
-routes.versioningRestore.options.route = "/version/restore/:redirect/:id"
-routes.versioningRestore.options.defaults.controller = "Versioning\Controller\Version"
-routes.versioningRestore.options.defaults.action = "restore"
-routes.versioningRestore.options.constraints.id = "[0-9]+"
-routes.versioningRestore.options.constraints.redirect = "[a-zA-Z]+"
-routes.versioningDelete.type = "Zend\Mvc\Router\Http\Segment"
-routes.versioningDelete.options.route = "/version/delete/:redirect/:id"
-routes.versioningDelete.options.defaults.controller = "Versioning\Controller\Version"
-routes.versioningDelete.options.defaults.action = "delete"
-routes.versioningDelete.options.constraints.id = "[0-9]+"
-routes.versioningDelete.options.constraints.redirect = "[a-zA-Z]+"
+| Module Name  | Route Value | Controller | Action |
+| ------------- | ------------- | ------------- | ------------- |
+| DefaultModule | / | DefaultModule\Controller\IndexController | index |
+| DefaultModule | /sign[/:action] | DefaultModule\Controller\SignController | N/A |
+| DefaultModule | /noaccess | DefaultModule\Controller\ErrorController | noaccess |
+| CMS | /cms/page[/:action] | CMS\Controller\PageController | N/A |
+| CMS | /cms/page/history/:id | CMS\Controller\PageController | history |
+| CMS | /cms/page/edit/:id | CMS\Controller\PageController | edit |
+| CMS | /cms/page/delete/:id | CMS\Controller\PageController | delete |
+| CMS | /cms/menu[/:action] | CMS\Controller\MenuController | N/A |
+| CMS | /cms/menu/edit/:id | CMS\Controller\MenuController | edit |
+| CMS | /cms/menu/delete/:id | CMS\Controller\MenuController | delete |
+| CMS | /cms/menuitem[/:action] | CMS\Controller\MenuItemController | N/A |
+| CMS | /cms/menuitem/edit/:id | CMS\Controller\MenuItemController | edit |
+| CMS | /cms/menuitem/delete/:id | CMS\Controller\MenuItemController | delete |
+| Users | /users[/:action] | Users\Controller\IndexController | N/A |
+| Users | /users/edit/:id | Users\Controller\IndexController | edit |
+| Users | /users/new | Users\Controller\IndexController | new |
+| Users | /users/delete/:id | Users\Controller\IndexController | delete |
+| Users | /roles[/:action] | Users\Controller\RolesController | N/A |
+| Users | /roles/edit/:id | Users\Controller\RolesController | edit |
+| Users | /roles/delete/:id | Users\Controller\RolesController | delete |
+| Users | /roles/privileges/:id | Users\Controller\RolesController | privileges |
+| Organizations | /organizations/type | Organizations\Controller\OrganizationsController | type |
+| Organizations | /organizations/atps | Organizations\Controller\OrganizationsController | atps |
+| Organizations | /organizations/atcs | Organizations\Controller\OrganizationsController | atcs |
+| Organizations | /organizations/more[/:id] | Organizations\Controller\OrganizationsController | more |
+| Organizations | /organizations/new | Organizations\Controller\OrganizationsController | new |
+| Organizations | /organizations/edit[/:id] | Organizations\Controller\OrganizationsController | edit |
+| Organizations | /organizations/delete[/:id] | Organizations\Controller\OrganizationsController | delete |
+| Courses | /resources[/:action] | Courses\Controller\ResourceController | N/A |
+| Courses | /resources[/:processResult] | Courses\Controller\ResourceController | index |
+| Courses | /resources/:courseId[/:processResult] | Courses\Controller\ResourceController | index |
+| Courses | /resources/new/:courseId | Courses\Controller\ResourceController | new |
+| Courses | /resources/edit/:id | Courses\Controller\ResourceController | edit |
+| Courses | /resources/edit/:id/:courseId | Courses\Controller\ResourceController | edit |
+| Courses | /resources/delete/:id | Courses\Controller\ResourceController | delete |
+| Courses | /resources/delete/:id/:courseId | Courses\Controller\ResourceController | delete |
+| Courses | /resources/download/:id | Courses\Controller\ResourceController | download |
+| Courses | /courses[/:action] | Courses\Controller\CourseController | N/A |
+| Courses | /courses/calendar | Courses\Controller\CourseController | calendar |
+| Courses | /courses/more/:id | Courses\Controller\CourseController | more |
+| Courses | /courses/enroll/:id | Courses\Controller\CourseController | enroll |
+| Courses | /courses/leave/:id | Courses\Controller\CourseController | leave |
+| Courses | /courses/edit/:id | Courses\Controller\CourseController | edit |
+| Courses | /courses/delete/:id | Courses\Controller\CourseController | delete |
+| Courses | /courses/:trainingManagerId | Courses\Controller\CourseController | index |
+| Courses | /courses/new/:trainingManagerId | Courses\Controller\CourseController | new |
+| Courses | /courses/edit/:id/:trainingManagerId | Courses\Controller\CourseController | edit |
+| Courses | /courses/ev-templates | Courses\Controller\CourseController | evTemplates |
+| Courses | /courses/ev-templates/new | Courses\Controller\CourseController | newEvTemplate |
+| Courses | /courses/ev-templates/edit[/:id] | Courses\Controller\CourseController | editEvTemplate |
+| Courses | /courses/evaluation[/:courseId] | Courses\Controller\CourseController | evaluation |
+| Courses | /courses/evaluation/new[/:courseId] | Courses\Controller\CourseController | newEvaluation |
+| Courses | /courses/evaluation/edit[/:courseId] | Courses\Controller\CourseController | editEvaluation |
+| Versioning | /version[/:action] | Versioning\Controller\VersionController | N/A |
+| Versioning | /version/restore/:redirect/:id | Versioning\Controller\VersionController | restore |
+| Versioning | /version/delete/:redirect/:id | Versioning\Controller\VersionController | delete |
