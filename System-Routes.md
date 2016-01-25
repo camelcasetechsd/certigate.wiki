@@ -3,57 +3,17 @@
 | defaultModule  | home  | /  | IndexController | indexAction |
 | defaultModule  | defaultSign  | /sign[/:action]  | SignController | N/A |
 | defaultModule  | noaccess  | /noaccess  | ErrorController | noaccess |
+| CMS  | cmsPage  | /cms/page[/:action]  | PageController | N/A |
+| CMS  | cmsPageHistory  | /cms/page/history/:id  | PageController | historyAction |
+| CMS  | cmsPageEdit  | /cms/page/edit/:id  | PageController | editAction |
+| CMS  | cmsPageDelete  | /cms/page/delete/:id  | PageController | deleteAction |
+| CMS  | cmsMenu  | /cms/menu[/:action]  | MenuController | N/A |
+| CMS  | cmsMenuEdit  | /cms/menu/edit/:id  | MenuController | editAction |
+| CMS  | cmsMenuDelete  | /cms/menu/delete/:id  | MenuController | deleteAction |
+| CMS  | cmsMenuItem  | /cms/menuitem[/:action]  | MenuItemController | N/A |
+| CMS  | cmsMenuItemEdit  | /cms/menuitem/edit/:id  | MenuItemController | editAction |
+| CMS  | cmsMenuItemDelete  | /cms/menuitem/delete/:id  | MenuItemController | deleteAction |
 
-routes.cmsPage.type = "Zend\Mvc\Router\Http\Segment"
-routes.cmsPage.options.route = "/cms/page[/:action]"
-routes.cmsPage.options.defaults.controller = "CMS\Controller\Page"
-routes.cmsPage.options.defaults.action = "index"
-routes.cmsPage.options.constraints.action = "[a-zA-Z][a-zA-Z0-9_-]*"
-routes.cmsPageHistory.type = "Zend\Mvc\Router\Http\Segment"
-routes.cmsPageHistory.options.route = "/cms/page/history/:id"
-routes.cmsPageHistory.options.defaults.controller = "CMS\Controller\Page"
-routes.cmsPageHistory.options.defaults.action = "history"
-routes.cmsPageHistory.options.constraints.id = "[0-9]+"
-routes.cmsPageEdit.type = "Zend\Mvc\Router\Http\Segment"
-routes.cmsPageEdit.options.route = "/cms/page/edit/:id"
-routes.cmsPageEdit.options.defaults.controller = "CMS\Controller\Page"
-routes.cmsPageEdit.options.defaults.action = "edit"
-routes.cmsPageEdit.options.constraints.id = "[0-9]+"
-routes.cmsPageDelete.type = "Zend\Mvc\Router\Http\Segment"
-routes.cmsPageDelete.options.route = "/cms/page/delete/:id"
-routes.cmsPageDelete.options.defaults.controller = "CMS\Controller\Page"
-routes.cmsPageDelete.options.defaults.action = "delete"
-routes.cmsPageDelete.options.constraints.id = "[0-9]+"
-routes.cmsMenu.type = "Zend\Mvc\Router\Http\Segment"
-routes.cmsMenu.options.route = "/cms/menu[/:action]"
-routes.cmsMenu.options.defaults.controller = "CMS\Controller\Menu"
-routes.cmsMenu.options.defaults.action = "index"
-routes.cmsMenu.options.constraints.action = "[a-zA-Z][a-zA-Z0-9_-]*"
-routes.cmsMenuEdit.type = "Zend\Mvc\Router\Http\Segment"
-routes.cmsMenuEdit.options.route = "/cms/menu/edit/:id"
-routes.cmsMenuEdit.options.defaults.controller = "CMS\Controller\Menu"
-routes.cmsMenuEdit.options.defaults.action = "edit"
-routes.cmsMenuEdit.options.constraints.id = "[0-9]+"
-routes.cmsMenuDelete.type = "Zend\Mvc\Router\Http\Segment"
-routes.cmsMenuDelete.options.route = "/cms/menu/delete/:id"
-routes.cmsMenuDelete.options.defaults.controller = "CMS\Controller\Menu"
-routes.cmsMenuDelete.options.defaults.action = "delete"
-routes.cmsMenuDelete.options.constraints.id = "[0-9]+"
-routes.cmsMenuItem.type = "Zend\Mvc\Router\Http\Segment"
-routes.cmsMenuItem.options.route = "/cms/menuitem[/:action]"
-routes.cmsMenuItem.options.defaults.controller = "CMS\Controller\MenuItem"
-routes.cmsMenuItem.options.defaults.action = "index"
-routes.cmsMenuItem.options.constraints.action = "[a-zA-Z][a-zA-Z0-9_-]*"
-routes.cmsMenuItemEdit.type = "Zend\Mvc\Router\Http\Segment"
-routes.cmsMenuItemEdit.options.route = "/cms/menuitem/edit/:id"
-routes.cmsMenuItemEdit.options.defaults.controller = "CMS\Controller\MenuItem"
-routes.cmsMenuItemEdit.options.defaults.action = "edit"
-routes.cmsMenuItemEdit.options.constraints.id = "[0-9]+"
-routes.cmsMenuItemDelete.type = "Zend\Mvc\Router\Http\Segment"
-routes.cmsMenuItemDelete.options.route = "/cms/menuitem/delete/:id"
-routes.cmsMenuItemDelete.options.defaults.controller = "CMS\Controller\MenuItem"
-routes.cmsMenuItemDelete.options.defaults.action = "delete"
-routes.cmsMenuItemDelete.options.constraints.id = "[0-9]+"
 routes.users.type = "Zend\Mvc\Router\Http\Segment"
 routes.users.options.route = "/users[/:action]"
 routes.users.options.defaults.controller = "Users\Controller\Index"
