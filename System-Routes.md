@@ -1,16 +1,9 @@
-routes.home.type = "Zend\Mvc\Router\Http\Literal"
-routes.home.options.route = "/"
-routes.home.options.defaults.controller = "DefaultModule\Controller\Index"
-routes.home.options.defaults.action = "index"
-routes.defaultSign.type = "Zend\Mvc\Router\Http\Segment"
-routes.defaultSign.options.route = "/sign[/:action]"
-routes.defaultSign.options.defaults.controller = "DefaultModule\Controller\Sign"
-routes.defaultSign.options.defaults.action = "index"
-routes.defaultSign.options.constraints.action = "[a-zA-Z][a-zA-Z0-9_-]*"
-routes.noaccess.type = "Zend\Mvc\Router\Http\Literal"
-routes.noaccess.options.route = "/noaccess"
-routes.noaccess.options.defaults.controller = "DefaultModule\Controller\Error"
-routes.noaccess.options.defaults.action = "noaccess"
+| Module Name  | Route Name  | Route Value | Controller | Action |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| defaultModule  | home  | /  | IndexController | indexAction |
+| defaultModule  | defaultSign  | /sign[/:action]  | SignController | N/A |
+| defaultModule  | noaccess  | /noaccess  | ErrorController | noaccess |
+
 routes.cmsPage.type = "Zend\Mvc\Router\Http\Segment"
 routes.cmsPage.options.route = "/cms/page[/:action]"
 routes.cmsPage.options.defaults.controller = "CMS\Controller\Page"
