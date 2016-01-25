@@ -57,6 +57,8 @@
 | Versioning | /version/restore/:redirect/:id | Versioning\Controller\VersionController | restore |
 | Versioning | /version/delete/:redirect/:id | Versioning\Controller\VersionController | delete |
 
+***
+
 **Notes:**
 
 What does "[/:foo]" means ?
@@ -71,3 +73,40 @@ How optional actions can be discovered ?
  For Example:
  * "/sign[/:action]" corresponds to "/sign/in" and "/sign/out"
  * In CRUDs like Page "/cms/page[/:action]" corresponds to "/cms/page", "/cms/page/new", ..etc
+
+***
+
+**Code used to generate the table above:**
+
+````
+<?php
+
+$routes = shell_exec("php vendor/bin/zf.php config list | grep routes");
+$routesArray =  explode(/*$delimiter =*/ ".type = ", $routes);
+
+// remove system urls
+unset($routesArray[0]);
+unset($routesArray[1]);
+unset($routesArray[2]);
+
+$routesMDString = "| Module Name  | Route Value | Controller | Action |
+| ------------- | ------------- | ------------- | ------------- |".PHP_EOL;
+
+foreach($routesArray as $routeString){
+    $routeInfoArray = explode(PHP_EOL, $routeString);
+    $routeValueArray = explode(" ", $routeInfoArray[1]);
+    $routeValue = trim(end($routeValueArray),'"');
+    $routeControllerArray = explode(" ", $routeInfoArray[2]);
+    $routeController = trim(end($routeControllerArray),'"')."Controller";
+    if(strpos($routeValue, ":action") !== false){
+        $routeAction = "N/A";
+    }else{
+        $routeActionArray = explode(" ", $routeInfoArray[3]);
+        $routeAction = trim(end($routeActionArray),'"');
+    }
+    $moduleNameArray = explode("\\", $routeController);
+    $moduleName = trim(reset($moduleNameArray),'"');
+    
+    $routesMDString .= "| $moduleName | $routeValue | $routeController | $routeAction |".PHP_EOL;
+}
+````
