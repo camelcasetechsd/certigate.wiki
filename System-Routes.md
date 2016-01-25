@@ -56,3 +56,18 @@
 | Versioning | /version[/:action] | Versioning\Controller\VersionController | N/A |
 | Versioning | /version/restore/:redirect/:id | Versioning\Controller\VersionController | restore |
 | Versioning | /version/delete/:redirect/:id | Versioning\Controller\VersionController | delete |
+
+**Notes:**
+
+What does "[/:foo]" means ?
+* It means optionally the url can be appended with extra "/dummyText" and that dummyText would be accessible in controller action via a parameter in request called "foo".
+
+What if "foo" in "[/:foo]" is replaced with "[/:action]" ?
+* It means that the value passed corresponding to the parameter named "action" is the controller action name, like "/new" means calling "newAction" method.
+
+How optional actions can be discovered ?
+* By checking the Controller class, every action method is a possible value for the action parameter;
+
+ For Example:
+ * "/sign[/:action]" corresponds to "/sign/in" and "/sign/out"
+ * In CRUDs like Page "/cms/page[/:action]" corresponds to "/cms/page", "/cms/page/new", ..etc
