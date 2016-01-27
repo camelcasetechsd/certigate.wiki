@@ -1,0 +1,5 @@
+- [x] Setup: Question and Answer opensource application following this [installation guide](http://www.question2answer.org/single-sign-on.php)
+- [x] Check available themes for appropriate display
+- [x] Doctrine should support enum fields
+- [x] logged in user session should include all needed data like 'email'
+- [x] deploy script should install q2a DB so that installation step is not needed anymore
