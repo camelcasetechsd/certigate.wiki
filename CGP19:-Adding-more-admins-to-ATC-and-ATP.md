@@ -1,0 +1,20 @@
+1- The Testing Center Admin can add more Testing Center Admins under its ATC
+
+2- The Training Manager can add more Training Manager under ATP
+
+View:
+  * Atcs view would have manage users icons per each atc
+  * Atps view would have manage users icons per each atp
+  * Manage:
+    * View Users attached with add/edit/delete
+
+ACL:
+  * Atc and Atp can access manage page
+  * Atc can not access Organization with type atp only, same for atp
+  * Atc can not access Organization s/he is not attached to, same for atp
+
+Form:
+  * OrganizationUser fields used
+  * User supports autocomplete
+  * Types for Atc are Atc or Proctor, Atp only for Atp
+  * User, type and organization are unique together
