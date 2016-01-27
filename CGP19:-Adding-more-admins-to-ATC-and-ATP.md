@@ -18,3 +18,9 @@ Form:
   * [x] User supports autocomplete
   * [x] Types for Atc are Atc or Proctor, Atp only for Atp
   * [x] User, type and organization are unique together
+
+Model:
+  * Role not existing for user should be added automatically
+
+Entity:
+  * Organization user should have role instead of type
