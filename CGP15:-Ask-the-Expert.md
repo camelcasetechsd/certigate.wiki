@@ -2,4 +2,5 @@
 - [x] Check available themes for appropriate display 'snowflat'
 - [x] Doctrine should support enum fields
 - [x] logged in user session should include all needed data like 'email'
+- [x] Admin only can access admin interface
 - [x] deploy script should install q2a DB so that installation step is not needed anymore
