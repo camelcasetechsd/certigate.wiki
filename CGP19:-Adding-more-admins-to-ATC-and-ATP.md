@@ -3,10 +3,10 @@
 2- The Training Manager can add more Training Manager under ATP
 
 View:
-  * Atcs view would have manage users icons per each atc
-  * Atps view would have manage users icons per each atp
+  * [x] Atcs view would have manage users icons per each atc
+  * [x] Atps view would have manage users icons per each atp
   * Manage:
-    * View Users attached with add/edit/delete
+    * [x] View Users attached with add/edit/delete
 
 ACL:
   * Atc and Atp can access manage page
@@ -14,7 +14,7 @@ ACL:
   * Atc can not access Organization s/he is not attached to, same for atp
 
 Form:
-  * OrganizationUser fields used
-  * User supports autocomplete
-  * Types for Atc are Atc or Proctor, Atp only for Atp
-  * User, type and organization are unique together
+  * [x] OrganizationUser fields used
+  * [x] User supports autocomplete
+  * [x] Types for Atc are Atc or Proctor, Atp only for Atp
+  * [x] User, type and organization are unique together
