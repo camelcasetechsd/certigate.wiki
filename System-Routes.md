@@ -44,9 +44,6 @@
 | Courses | /courses/leave/:id | Courses\Controller\CourseController | leave |
 | Courses | /courses/edit/:id | Courses\Controller\CourseController | edit |
 | Courses | /courses/delete/:id | Courses\Controller\CourseController | delete |
-| Courses | /courses/:trainingManagerId | Courses\Controller\CourseController | index |
-| Courses | /courses/new/:trainingManagerId | Courses\Controller\CourseController | new |
-| Courses | /courses/edit/:id/:trainingManagerId | Courses\Controller\CourseController | edit |
 | Courses | /courses/ev-templates | Courses\Controller\CourseController | evTemplates |
 | Courses | /courses/ev-templates/new | Courses\Controller\CourseController | newEvTemplate |
 | Courses | /courses/ev-templates/edit[/:id] | Courses\Controller\CourseController | editEvTemplate |
