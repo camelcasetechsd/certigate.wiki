@@ -23,4 +23,4 @@ Model:
   * Role not existing for user should be added automatically
 
 Entity:
-  * Organization user should have role instead of type
+  * [x] Organization user should have role instead of type
