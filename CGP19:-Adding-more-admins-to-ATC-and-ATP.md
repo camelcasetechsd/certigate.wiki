@@ -7,11 +7,13 @@ View:
   * [x] Atps view would have manage users icons per each atp
   * Manage:
     * [x] View Users attached with add/edit/delete
+    * [x] Current user would not be displayed can not delete him/herself
 
 ACL:
-  * Atc and Atp can access manage page
-  * Atc can not access Organization with type atp only, same for atp
-  * Atc can not access Organization s/he is not attached to, same for atp
+  * [x] Atc and Atp can access manage page
+  * [x] Atc can not access Organization with type atp only, same for atp
+  * [x] Atc can not access Organization s/he is not attached to, same for atp
+  * [x] Current User can not delete himself
 
 Form:
   * [x] OrganizationUser fields used
