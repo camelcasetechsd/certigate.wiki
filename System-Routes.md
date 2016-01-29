@@ -1,5 +1,7 @@
 | Module Name  | Route Value | Controller | Action |
 | ------------- | ------------- | ------------- | ------------- |
+| Module Name  | Route Value | Controller | Action |
+| ------------- | ------------- | ------------- | ------------- |
 | DefaultModule | / | DefaultModule\Controller\IndexController | index |
 | DefaultModule | /sign[/:action] | DefaultModule\Controller\SignController | N/A |
 | DefaultModule | /noaccess | DefaultModule\Controller\ErrorController | noaccess |
@@ -21,6 +23,11 @@
 | Users | /roles/edit/:id | Users\Controller\RolesController | edit |
 | Users | /roles/delete/:id | Users\Controller\RolesController | delete |
 | Users | /roles/privileges/:id | Users\Controller\RolesController | privileges |
+| Organizations | /organization-users[/:action] | Organizations\Controller\OrganizationUsersController | N/A |
+| Organizations | /organization-users/:organizationId | Organizations\Controller\OrganizationUsersController | index |
+| Organizations | /organization-users/new/:organizationId | Organizations\Controller\OrganizationUsersController | new |
+| Organizations | /organization-users/edit/:id | Organizations\Controller\OrganizationUsersController | edit |
+| Organizations | /organization-users/delete/:id | Organizations\Controller\OrganizationUsersController | delete |
 | Organizations | /organizations/type | Organizations\Controller\OrganizationsController | type |
 | Organizations | /organizations/atps | Organizations\Controller\OrganizationsController | atps |
 | Organizations | /organizations/atcs | Organizations\Controller\OrganizationsController | atcs |
@@ -39,6 +46,7 @@
 | Courses | /resources/download/:id | Courses\Controller\ResourceController | download |
 | Courses | /courses[/:action] | Courses\Controller\CourseController | N/A |
 | Courses | /courses/calendar | Courses\Controller\CourseController | calendar |
+| Courses | /courses/instructor-calendar | Courses\Controller\CourseController | instructorCalendar |
 | Courses | /courses/more/:id | Courses\Controller\CourseController | more |
 | Courses | /courses/enroll/:id | Courses\Controller\CourseController | enroll |
 | Courses | /courses/leave/:id | Courses\Controller\CourseController | leave |
@@ -50,6 +58,13 @@
 | Courses | /courses/evaluation[/:courseId] | Courses\Controller\CourseController | evaluation |
 | Courses | /courses/evaluation/new[/:courseId] | Courses\Controller\CourseController | newEvaluation |
 | Courses | /courses/evaluation/edit[/:courseId] | Courses\Controller\CourseController | editEvaluation |
+| Courses | /courses/exam/book | Courses\Controller\ExamController | book |
+| Courses | /courses/exam/requests | Courses\Controller\ExamController | requests |
+| Courses | /courses/exam/request/accept[/:id] | Courses\Controller\ExamController | accept |
+| Courses | /courses/exam/request/decline[/:id] | Courses\Controller\ExamController | decline |
+| Courses | /courses/exam/tvtc/accept[/:id] | Courses\Controller\ExamController | tvtcAccept |
+| Courses | /courses/exam/tvtc/decline[/:id] | Courses\Controller\ExamController | tvtcDecline |
+| Courses | /courses/vote[/:courseId] | Courses\Controller\CourseController | vote |
 | Versioning | /version[/:action] | Versioning\Controller\VersionController | N/A |
 | Versioning | /version/restore/:redirect/:id | Versioning\Controller\VersionController | restore |
 | Versioning | /version/delete/:redirect/:id | Versioning\Controller\VersionController | delete |
