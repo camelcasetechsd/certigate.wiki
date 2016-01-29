@@ -1,7 +1,5 @@
 | Module Name  | Route Value | Controller | Action |
 | ------------- | ------------- | ------------- | ------------- |
-| Module Name  | Route Value | Controller | Action |
-| ------------- | ------------- | ------------- | ------------- |
 | DefaultModule | / | DefaultModule\Controller\IndexController | index |
 | DefaultModule | /sign[/:action] | DefaultModule\Controller\SignController | N/A |
 | DefaultModule | /noaccess | DefaultModule\Controller\ErrorController | noaccess |
