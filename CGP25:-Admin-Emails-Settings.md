@@ -25,5 +25,5 @@ Seeds:
 * [x] Add menu item for settings
 
 Usage:
- * Replace contacts settings with DB ones
- * Cache settings using memcache
+ * [x] Replace contacts settings with DB ones
+ * [x] Cache settings using memcache
