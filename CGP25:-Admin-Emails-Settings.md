@@ -1,21 +1,21 @@
 Entity:
- * key
- * value
- * created
- * modified
+ * [x] name [unique]
+ * [x] value
+ * [x] created
+ * [x] modified
 
 Form:
- * key*
- * value*
+ * [x] name*
+ * [x] value*
 
 View:
-* Create /Edit /List settings
+* [x] Create /Edit /List settings
 
 Controller:
-* Main CRUD actions
+* [x] Main CRUD actions
 
 ACL:
-* Admin only can access this CRUD
+* [x] Admin only can access this CRUD
 
 Seeds:
 * Add three settings for:
