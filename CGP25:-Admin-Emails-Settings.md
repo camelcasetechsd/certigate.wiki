@@ -19,6 +19,11 @@ ACL:
 
 Seeds:
 * Add three settings for:
-  * Administrator email 
-  * Operations email
-  * TCTC email
+  * [x] Administrator email 
+  * [x] Operations email
+  * [x] TCTC email
+* [x] Add menu item for settings
+
+Usage:
+ * Replace contacts settings with DB ones
+ * Cache settings using memcache
