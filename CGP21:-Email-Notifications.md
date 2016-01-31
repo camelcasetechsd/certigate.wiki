@@ -1,0 +1,2 @@
+* Install [SlmQueueDoctrine](https://github.com/juriansluiman/SlmQueueDoctrine) following [configuration](https://github.com/juriansluiman/SlmQueue/blob/master/docs/2.Configuration.md)
+* Add notification service to use send mail job
