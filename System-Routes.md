@@ -1,8 +1,10 @@
 | Module Name  | Route Value | Controller | Action |
 | ------------- | ------------- | ------------- | ------------- |
+| SlmQueueDoctrine | [--executionTime=] | SlmQueueDoctrine\Controller\DoctrineWorkerControllerController | recover |
 | DefaultModule | / | DefaultModule\Controller\IndexController | index |
 | DefaultModule | /sign[/:action] | DefaultModule\Controller\SignController | N/A |
 | DefaultModule | /noaccess | DefaultModule\Controller\ErrorController | noaccess |
+| DefaultModule | /resource_not_found | DefaultModule\Controller\ErrorController | resourceNotFound |
 | CMS | /cms/page[/:action] | CMS\Controller\PageController | N/A |
 | CMS | /cms/page/history/:id | CMS\Controller\PageController | history |
 | CMS | /cms/page/edit/:id | CMS\Controller\PageController | edit |
@@ -45,6 +47,7 @@
 | Courses | /courses[/:action] | Courses\Controller\CourseController | N/A |
 | Courses | /courses/calendar | Courses\Controller\CourseController | calendar |
 | Courses | /courses/instructor-calendar | Courses\Controller\CourseController | instructorCalendar |
+| Courses | /courses/instructor-training | Courses\Controller\CourseController | instructorTraining |
 | Courses | /courses/more/:id | Courses\Controller\CourseController | more |
 | Courses | /courses/enroll/:id | Courses\Controller\CourseController | enroll |
 | Courses | /courses/leave/:id | Courses\Controller\CourseController | leave |
@@ -66,6 +69,9 @@
 | Versioning | /version[/:action] | Versioning\Controller\VersionController | N/A |
 | Versioning | /version/restore/:redirect/:id | Versioning\Controller\VersionController | restore |
 | Versioning | /version/delete/:redirect/:id | Versioning\Controller\VersionController | delete |
+| System | /system/settings[/:action] | System\Controller\SettingsController | N/A |
+| System | /system/settings/edit/:id | System\Controller\SettingsController | edit |
+| System | /system/settings/delete/:id | System\Controller\SettingsController | delete |
 | Question2Answer | /q2a | N/A | N/A |
 
 ***
