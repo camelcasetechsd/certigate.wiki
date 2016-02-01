@@ -28,6 +28,7 @@
 | Organizations | /organization-users/new/:organizationId | Organizations\Controller\OrganizationUsersController | new |
 | Organizations | /organization-users/edit/:id | Organizations\Controller\OrganizationUsersController | edit |
 | Organizations | /organization-users/delete/:id | Organizations\Controller\OrganizationUsersController | delete |
+| Organizations | /organizations | Organizations\Controller\OrganizationsController | index |
 | Organizations | /organizations/type | Organizations\Controller\OrganizationsController | type |
 | Organizations | /organizations/atps | Organizations\Controller\OrganizationsController | atps |
 | Organizations | /organizations/atcs | Organizations\Controller\OrganizationsController | atcs |
