@@ -16,7 +16,7 @@ Organization fields need to be changed to some other type
 
 8. [x] ZipCode ( must be normal text field)
 
-9. Remove longitude and latitude fields, use map instead 
+9. [x] Remove longitude and latitude fields, use map instead 
 
 Also, please correct spelling of the following:
 
@@ -37,3 +37,13 @@ Also change:
 * [x] Revise all placeholders
 
 * [x] Revise all labels
+
+For date fields all over the system
+
+* [x] Revise placeholders
+
+* [x] Revise labels
+
+* [x] unify format to dd/mm/yyyy
+
+* [x] use jquery date picker
