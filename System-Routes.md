@@ -4,14 +4,6 @@
 | DoctrineORMModule | /ocra_service_manager_yuml | DoctrineORMModule\Yuml\YumlControllerController | index |
 | DefaultModule | / | DefaultModule\Controller\IndexController | index |
 | DefaultModule | /sign[/:action] | DefaultModule\Controller\SignController | N/A |
-| DefaultM"...
-vagrant@vagrant-ubuntu-trusty-64:/vagrant$ php generateRoutes.php 
-| Module Name  | Route Value | Controller | Action |
-| ------------- | ------------- | ------------- | ------------- |
-| SlmQueueDoctrine | [--executionTime=] | SlmQueueDoctrine\Controller\DoctrineWorkerControllerController | recover |
-| DoctrineORMModule | /ocra_service_manager_yuml | DoctrineORMModule\Yuml\YumlControllerController | index |
-| DefaultModule | / | DefaultModule\Controller\IndexController | index |
-| DefaultModule | /sign[/:action] | DefaultModule\Controller\SignController | N/A |
 | DefaultModule | /contact-us | DefaultModule\Controller\ContactUsController | index |
 | DefaultModule | /noaccess | DefaultModule\Controller\ErrorController | noaccess |
 | DefaultModule | /resource_not_found | DefaultModule\Controller\ErrorController | resourceNotFound |
