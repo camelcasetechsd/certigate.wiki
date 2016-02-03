@@ -18,4 +18,4 @@ Contact us submission:
 
 * [x] Send mail to operations and admin
 
-* Return success message on action completion
+* [x] Return success message on action completion
