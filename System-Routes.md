@@ -1,10 +1,22 @@
 | Module Name  | Route Value | Controller | Action |
 | ------------- | ------------- | ------------- | ------------- |
 | SlmQueueDoctrine | [--executionTime=] | SlmQueueDoctrine\Controller\DoctrineWorkerControllerController | recover |
+| DoctrineORMModule | /ocra_service_manager_yuml | DoctrineORMModule\Yuml\YumlControllerController | index |
 | DefaultModule | / | DefaultModule\Controller\IndexController | index |
 | DefaultModule | /sign[/:action] | DefaultModule\Controller\SignController | N/A |
+| DefaultM"...
+vagrant@vagrant-ubuntu-trusty-64:/vagrant$ php generateRoutes.php 
+| Module Name  | Route Value | Controller | Action |
+| ------------- | ------------- | ------------- | ------------- |
+| SlmQueueDoctrine | [--executionTime=] | SlmQueueDoctrine\Controller\DoctrineWorkerControllerController | recover |
+| DoctrineORMModule | /ocra_service_manager_yuml | DoctrineORMModule\Yuml\YumlControllerController | index |
+| DefaultModule | / | DefaultModule\Controller\IndexController | index |
+| DefaultModule | /sign[/:action] | DefaultModule\Controller\SignController | N/A |
+| DefaultModule | /contact-us | DefaultModule\Controller\ContactUsController | index |
 | DefaultModule | /noaccess | DefaultModule\Controller\ErrorController | noaccess |
 | DefaultModule | /resource_not_found | DefaultModule\Controller\ErrorController | resourceNotFound |
+| DefaultModule | /general-resources | DefaultModule\Controller\IndexController | generalResources |
+| DefaultModule | /general-resources/download[/:filename] | DefaultModule\Controller\IndexController | download |
 | CMS | /cms/page[/:action] | CMS\Controller\PageController | N/A |
 | CMS | /cms/page/history/:id | CMS\Controller\PageController | history |
 | CMS | /cms/page/edit/:id | CMS\Controller\PageController | edit |
@@ -19,10 +31,12 @@
 | Users | /users/edit/:id | Users\Controller\IndexController | edit |
 | Users | /users/new | Users\Controller\IndexController | new |
 | Users | /users/delete/:id | Users\Controller\IndexController | delete |
+| Users | /users/activate/:id | Users\Controller\IndexController | activate |
 | Users | /roles[/:action] | Users\Controller\RolesController | N/A |
 | Users | /roles/edit/:id | Users\Controller\RolesController | edit |
 | Users | /roles/delete/:id | Users\Controller\RolesController | delete |
 | Users | /roles/privileges/:id | Users\Controller\RolesController | privileges |
+| [a-z]{2}(_[A-Z]{2})?Controller | [/:lang] | [a-z]{2}(_[A-Z]{2})?Controller | LosI18n\Controller |
 | Organizations | /organization-users[/:action] | Organizations\Controller\OrganizationUsersController | N/A |
 | Organizations | /organization-users/:organizationId | Organizations\Controller\OrganizationUsersController | index |
 | Organizations | /organization-users/new/:organizationId | Organizations\Controller\OrganizationUsersController | new |
@@ -67,6 +81,7 @@
 | Courses | /courses/exam/tvtc/accept[/:id] | Courses\Controller\ExamController | tvtcAccept |
 | Courses | /courses/exam/tvtc/decline[/:id] | Courses\Controller\ExamController | tvtcDecline |
 | Courses | /courses/vote[/:courseId] | Courses\Controller\CourseController | vote |
+| Courses | /courses/outlines[/:courseId] | Courses\Controller\OutlineController | index |
 | Versioning | /version[/:action] | Versioning\Controller\VersionController | N/A |
 | Versioning | /version/restore/:redirect/:id | Versioning\Controller\VersionController | restore |
 | Versioning | /version/delete/:redirect/:id | Versioning\Controller\VersionController | delete |
