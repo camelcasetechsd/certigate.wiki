@@ -18,8 +18,7 @@ new Mail templates:
 * [x] Send notification email on course creation to admin
 * [x] Send notification email on exam book to admin and operations
 * [x] Send request email on exam book to tvtc
-
-Course creation (admin "notification") 1
-Registration (admin "notification")
-Instructor (admin "notification", operations "welcome kit") 2, 3
-Organization (admin "notification", operations "welcome kit") 4,5
+* Send notification email on user creation to admin
+* Send welcome kit email on instructor user creation to operations
+* Send notification email on organization creation to admin
+* Send welcome kit email on organization creation to operations
