@@ -1,0 +1,25 @@
+new Mail templates:
+* [x] new course notification
+* [x] new user notification
+* [x] instructor welcome kit
+* [x] new organization notification
+* [x] organization welcome kit
+* [x] new exam notification
+* [x] exam approval request
+
+* [x] Update MailTemplates class with the new types
+
+* [x] Create settings keys constants
+* [x] Update seeds and system to use constants
+
+* [x] Add from email 'system email' to use as sender
+* [x] Update system to always send mails from that mail
+
+* Send notification email on course creation to admin
+* Send notification email on exam book to admin and operations
+* Send request email on exam book to tvtc
+
+Course creation (admin "notification") 1
+Registration (admin "notification")
+Instructor (admin "notification", operations "welcome kit") 2, 3
+Organization (admin "notification", operations "welcome kit") 4,5
