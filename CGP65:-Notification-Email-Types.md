@@ -15,9 +15,9 @@ new Mail templates:
 * [x] Add from email 'system email' to use as sender
 * [x] Update system to always send mails from that mail
 
-* Send notification email on course creation to admin
-* Send notification email on exam book to admin and operations
-* Send request email on exam book to tvtc
+* [x] Send notification email on course creation to admin
+* [x] Send notification email on exam book to admin and operations
+* [x] Send request email on exam book to tvtc
 
 Course creation (admin "notification") 1
 Registration (admin "notification")
