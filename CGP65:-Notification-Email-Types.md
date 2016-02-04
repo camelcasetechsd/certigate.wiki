@@ -20,5 +20,5 @@ new Mail templates:
 * [x] Send request email on exam book to tvtc
 * [x] Send notification email on user creation to admin
 * [x] Send welcome kit email on instructor user creation to operations
-* Send notification email on organization creation to admin
-* Send welcome kit email on organization creation to operations
+* [x] Send notification email on organization creation to admin
+* [x] Send welcome kit email on organization creation to operations
