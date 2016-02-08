@@ -23,13 +23,13 @@
     * [x] editEvaluationAction [Course controller]
     * [x] newEvaluationAction [Course controller] 
   * Manage Organizations [TM/TCA]
-    * newAction [OrganizationUser controller] {acc. to org. type} 
-    * editAction [OrganizationUser controller] {acc. to org. type}  
-    * deleteAction [OrganizationUser controller] {acc. to org. type} 
-    * indexAction [OrganizationUser controller] {acc. to org. type} 
-    * editAction [Organization controller] {acc. to org. type}
-    * newAction [Organization controller] {acc. to queried type}
-    * typeAction [Organization controller] {at least TM or TCA}
-    * saveStateAction [Organization controller] {acc. to submitted type}
+    * [x] newAction [OrganizationUser controller] {acc. to org. type} 
+    * [x] editAction [OrganizationUser controller] {acc. to org. type}  
+    * [x] deleteAction [OrganizationUser controller] {acc. to org. type} 
+    * [x] indexAction [OrganizationUser controller] {acc. to org. type} 
+    * [x] editAction [Organization controller] {acc. to org. type}
+    * [x] newAction [Organization controller] {acc. to queried type}
+    * [x] typeAction [Organization controller] {at least TM or TCA}
+    * [x] saveStateAction [Organization controller] {acc. to submitted type}
   * Book Exam [TCA]
-    * bookAction [Exam controller]
+    * [x] bookAction [Exam controller]
