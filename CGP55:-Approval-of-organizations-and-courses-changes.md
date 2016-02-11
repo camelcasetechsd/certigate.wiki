@@ -22,3 +22,6 @@
      * [x] voteAction
      * [x] moreAction
      * [x] calendarAction
+  * organization:
+     * moreAction
+     * calendarAction
