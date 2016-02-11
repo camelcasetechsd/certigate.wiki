@@ -19,6 +19,6 @@
   * [x] Evaluation entity and it's question association in course entity need to be versioned
 * get approved version
   * course:
-     * voteAction
+     * [x] voteAction
      * [x] moreAction
      * [x] calendarAction
