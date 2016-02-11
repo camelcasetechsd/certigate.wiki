@@ -6,6 +6,8 @@
   * [x] Update entity with approved version data
   * [x] Get associations instead of ids
 
+***
+
 * Status is not approved when non-admin edit:
   * [x] Evaluation questions
   * [x] Resources
