@@ -20,5 +20,5 @@
 * get approved version
   * course:
      * voteAction
-     * moreAction
+     * [x] moreAction
      * [x] calendarAction
