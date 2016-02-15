@@ -5,10 +5,11 @@
   * [x] Get latest approved version
   * [x] Update entity with approved version data
   * [x] Get associations instead of ids
-* [x] loggable should delete old entries in case of approval
-* entity should keep only approved version - non-approved version in case of create only -
-* loggable should keep one version per entity
-* edit/index action should view latest version non-approved data -if exists- or just entity
+* [x] Versioning should be used for admin side
+* [x] Entity should keep only approved version - non-approved version in case of create only -
+* [x] Versioning should delete old entries in case of approval
+* [x] Edit/index action should view latest approved version
+* New approval action should view edited versions - with approve action for admin - that would update entities with that data
 
 ***
 
