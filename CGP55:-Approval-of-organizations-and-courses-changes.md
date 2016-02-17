@@ -9,7 +9,7 @@
 * [x] Entity should keep only approved version - non-approved version in case of create only -
 * [x] Versioning should delete old entries in case of approval
 * [x] Edit/index action should view latest approved version
-* New approval action should view edited versions - with approve action for admin - that would update entities with that data
+* [x] add user id and status to log entries
 
 ***
 
@@ -27,6 +27,8 @@
      * [x] voteAction
      * [x] moreAction
      * [x] calendarAction
+     * New approval action should view edited versions - with approve action for admin - that would update entities with that data
+       * add link in index for entries with non approved versions
   * organization:
      * moreAction
      * calendarAction
