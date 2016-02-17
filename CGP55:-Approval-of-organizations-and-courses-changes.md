@@ -27,8 +27,10 @@
      * [x] voteAction
      * [x] moreAction
      * [x] calendarAction
-     * New approval action should view edited versions - with approve action for admin - that would update entities with that data
-       * add link in index for entries with non approved versions
+     * [x] New approval action should view edited versions - with approve action for admin - that would update entities with that data
+       * [x] add link in index
   * organization:
      * moreAction
      * calendarAction
+     * New approval action should view edited versions - with approve action for admin - that would update entities with that data
+       * add link in index, atp and atc lists
