@@ -24,7 +24,7 @@
   * [x] Evaluation entity and it's question association in course entity need to be versioned
 * Status field should be called status
   * [x] Evaluation entity should use status instead of isApproved
-  * Organization entity should use status instead of active
+  * [x] Organization entity should use status instead of active
 * get approved version
   * course:
      * [x] voteAction
