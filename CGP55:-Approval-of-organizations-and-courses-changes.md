@@ -35,3 +35,16 @@
   * organization:
      * [x] New approval action should view edited versions - with approve action for admin - that would update entities with that data
        * [x] add link in index, atp and atc lists
+
+For the training manager
+
+ * [x] change edit button to be "Submit for admin approval"
+ * check notification sent after every change .
+
+For both Training manager and admin
+
+ * put a notice in the header of the edit form to notify the training manager that there are some changes pending for Admin approval , and add a link to the pending url to view latest changes of the course / organisation
+
+For Admin
+
+ * [x] Add a button for disapprove the version submitted
