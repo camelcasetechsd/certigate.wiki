@@ -43,7 +43,7 @@ For the training manager
 
 For both Training manager and admin
 
- * put a notice in the header of the edit form to notify the training manager that there are some changes pending for Admin approval , and add a link to the pending url to view latest changes of the course / organisation
+ * [x] put a notice in the header of the edit form to notify the training manager that there are some changes pending for Admin approval , and add a link to the pending url to view latest changes of the course / organisation
 
 For Admin
 
