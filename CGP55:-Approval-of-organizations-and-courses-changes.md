@@ -40,14 +40,14 @@ For the training manager
 
  * [x] change edit button to be "Submit for admin approval"
  * check notification sent after every change .
-   * organization create
-   * organization edit
-   * course create
-   * course edit
-   * evaluation create
-   * evaluation edit
-   * resources create
-   * resources edit
+   * [x] organization create
+   * [x] organization edit
+   * [x] course create
+   * [x] course edit
+   * [x] evaluation create
+   * [x] evaluation edit
+   * [x] resources create
+   * [x] resources edit
 
 For both Training manager and admin
 
