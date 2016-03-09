@@ -15,3 +15,6 @@ Api Edges :
 * url : http://local-certigate.com/estore/index.php?route=api/...&token=TOKEN_FROM_LOGIN_EDGE
 
 * method : GET|POST
+
+
+[Configurable product how to ?](http://code.tutsplus.com/tutorials/how-to-set-up-configurable-products-using-options-in-opencart--cms-22698)
