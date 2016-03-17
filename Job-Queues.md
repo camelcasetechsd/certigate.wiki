@@ -1,4 +1,5 @@
 **Mail Job**
 ````
-php public/index.php queue doctrine default --start
+php public/index.php queue doctrine default --start --timeout=60
 ````
+* timeout is in minutes, after which script is expected to terminate, here it will terminate after 1 hour (60 min.)
