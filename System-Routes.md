@@ -1,5 +1,6 @@
 | Module Name  | Route Value | Controller | Action |
 | ------------- | ------------- | ------------- | ------------- |
+| SlmQueueDoctrine | --start | SlmQueueDoctrine\Controller\DoctrineWorkerControllerController | process |
 | SlmQueueDoctrine | [--executionTime=] | SlmQueueDoctrine\Controller\DoctrineWorkerControllerController | recover |
 | DoctrineORMModule | /ocra_service_manager_yuml | DoctrineORMModule\Yuml\YumlControllerController | index |
 | DefaultModule | / | DefaultModule\Controller\IndexController | index |
@@ -52,7 +53,6 @@
 | Organizations | /organizations/approve/:id | Organizations\Controller\OrganizationsController | approve |
 | Organizations | /organizations/disapprove/:id | Organizations\Controller\OrganizationsController | disapprove |
 | Organizations | /organizations/download/:id/:type[/:notApproved] | Organizations\Controller\OrganizationsController | download |
-| routes.org_typeController | true | routes.org_typeController |  |
 | Organizations | /organizations/type | Organizations\Controller\OrganizationsController | type |
 | Organizations | /organizations/atps | Organizations\Controller\OrganizationsController | atps |
 | Organizations | /organizations/atcs | Organizations\Controller\OrganizationsController | atcs |
@@ -67,13 +67,9 @@
 | Organizations | /organizations/renew[/:organizationId[/:metaId]] | Organizations\Controller\OrganizationsController | renew |
 | Courses | /quote | Courses\Controller\QuoteController | index |
 | Courses | /quote/training/:type | Courses\Controller\QuoteController | training |
-| Controller | routes.quoteProcess | Controller |  |
 | Courses | /quote/process/:type/:id | Courses\Controller\QuoteController | process |
-| routes.quoteDeleteController | [0-9]+ | routes.quoteDeleteController |  |
 | Courses | /quote/delete/:type/:id | Courses\Controller\QuoteController | delete |
-| routes.quoteDownloadController | [0-9]+ | routes.quoteDownloadController |  |
 | Courses | /quote/download/:type/:id | Courses\Controller\QuoteController | download |
-| routes.courseEventsController | [0-9]+ | routes.courseEventsController |  |
 | Courses | /course-events[/:courseId] | Courses\Controller\CourseEventController | index |
 | Courses | /course-events/new[/:courseId] | Courses\Controller\CourseEventController | new |
 | Courses | /course-events/edit/:id[/:courseId] | Courses\Controller\CourseEventController | edit |
@@ -152,15 +148,13 @@ How optional actions can be discovered ?
 $routes = shell_exec("php vendor/bin/zf.php config list | grep routes");
 $routesArray =  explode(/*$delimiter =*/ ".type = ", $routes);
 
-// remove system urls
-unset($routesArray[0]);
-unset($routesArray[1]);
-unset($routesArray[2]);
-
 $routesMDString = "| Module Name  | Route Value | Controller | Action |
 | ------------- | ------------- | ------------- | ------------- |".PHP_EOL;
 
 foreach($routesArray as $routeString){
+    if(substr_count( $routeString, PHP_EOL ) < 4){
+        continue;
+    }
     $routeInfoArray = explode(PHP_EOL, $routeString);
     $routeValueArray = explode(" ", $routeInfoArray[1]);
     $routeValue = trim(end($routeValueArray),'"');
