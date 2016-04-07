@@ -10,6 +10,7 @@
 | DefaultModule | /resource_not_found | DefaultModule\Controller\ErrorController | resourceNotFound |
 | DefaultModule | /general-resources | DefaultModule\Controller\IndexController | generalResources |
 | DefaultModule | /general-resources/download[/:filename] | DefaultModule\Controller\IndexController | download |
+| DefaultModule | /no-organization-users | DefaultModule\Controller\ErrorController | noOrganizationUsers |
 | CMS | /cms/page[/:action] | CMS\Controller\PageController | N/A |
 | CMS | /cms/page/history/:id | CMS\Controller\PageController | history |
 | CMS | /cms/page/edit/:id | CMS\Controller\PageController | edit |
@@ -24,11 +25,18 @@
 | CMS | /cms/menuitem/edit/:id | CMS\Controller\MenuItemController | edit |
 | CMS | /cms/menuitem/delete/:id | CMS\Controller\MenuItemController | delete |
 | CMS | /cms/menuitem/activate/:id | CMS\Controller\MenuItemController | activate |
+| CMS | /cms/press-release[/:status/:unsubscribeFlag[/:failureMessage]] | CMS\Controller\PressReleaseController | index |
+| CMS | /cms/press-release/subscribe | CMS\Controller\PressReleaseController | subscribe |
+| CMS | /cms/press-release/unsubscribe[/:userId/:token] | CMS\Controller\PressReleaseController | unsubscribe |
+| CMS | /press[/:id] | CMS\Controller\PressController | details |
+| CMS | /pdf[/:newsId] | CMS\Controller\PressController | pdf |
 | Users | /users[/:action] | Users\Controller\IndexController | N/A |
 | Users | /users/edit/:id | Users\Controller\IndexController | edit |
 | Users | /users/new | Users\Controller\IndexController | new |
 | Users | /users/delete/:id | Users\Controller\IndexController | delete |
 | Users | /users/activate/:id | Users\Controller\IndexController | activate |
+| Users | /users/instructors | Users\Controller\IndexController | instructors |
+| Users | /users/more/:id | Users\Controller\IndexController | more |
 | Users | /roles[/:action] | Users\Controller\RolesController | N/A |
 | Users | /roles/edit/:id | Users\Controller\RolesController | edit |
 | Users | /roles/delete/:id | Users\Controller\RolesController | delete |
@@ -37,21 +45,39 @@
 | Organizations | /organization-users[/:action] | Organizations\Controller\OrganizationUsersController | N/A |
 | Organizations | /organization-users/:organizationId | Organizations\Controller\OrganizationUsersController | index |
 | Organizations | /organization-users/new/:organizationId | Organizations\Controller\OrganizationUsersController | new |
-| Organizations | /organization-users/edit/:id | Organizations\Controller\OrganizationUsersController | edit |
-| Organizations | /organization-users/delete/:id | Organizations\Controller\OrganizationUsersController | delete |
+| Organizations | /organization-users/edit/:organizationId | Organizations\Controller\OrganizationUsersController | edit |
+| Organizations | /organization-users/delete/:organizationId | Organizations\Controller\OrganizationUsersController | delete |
 | Organizations | /organizations | Organizations\Controller\OrganizationsController | index |
 | Organizations | /organizations/pending/:id | Organizations\Controller\OrganizationsController | pending |
 | Organizations | /organizations/approve/:id | Organizations\Controller\OrganizationsController | approve |
+| Organizations | /organizations/disapprove/:id | Organizations\Controller\OrganizationsController | disapprove |
 | Organizations | /organizations/download/:id/:type[/:notApproved] | Organizations\Controller\OrganizationsController | download |
 | routes.org_typeController | true | routes.org_typeController |  |
 | Organizations | /organizations/type | Organizations\Controller\OrganizationsController | type |
 | Organizations | /organizations/atps | Organizations\Controller\OrganizationsController | atps |
 | Organizations | /organizations/atcs | Organizations\Controller\OrganizationsController | atcs |
+| Organizations | /organizations/distributors | Organizations\Controller\OrganizationsController | distributors |
+| Organizations | /organizations/resellers | Organizations\Controller\OrganizationsController | resellers |
 | Organizations | /organizations/more[/:id] | Organizations\Controller\OrganizationsController | more |
-| Organizations | /organizations/new | Organizations\Controller\OrganizationsController | new |
+| Organizations | /organizations/new[/:v1[/:v2[/:v3[/:v4]]]] | Organizations\Controller\OrganizationsController | new |
 | Organizations | /organizations/edit[/:id] | Organizations\Controller\OrganizationsController | edit |
 | Organizations | /organizations/delete[/:id] | Organizations\Controller\OrganizationsController | delete |
 | Organizations | /organizations/savestate | Organizations\Controller\OrganizationsController | saveState |
+| Organizations | /organizations/myorganizations | Organizations\Controller\OrganizationsController | myOrganizations |
+| Organizations | /organizations/renew[/:organizationId[/:metaId]] | Organizations\Controller\OrganizationsController | renew |
+| Courses | /quote | Courses\Controller\QuoteController | index |
+| Courses | /quote/training/:type | Courses\Controller\QuoteController | training |
+| Controller | routes.quoteProcess | Controller |  |
+| Courses | /quote/process/:type/:id | Courses\Controller\QuoteController | process |
+| routes.quoteDeleteController | [0-9]+ | routes.quoteDeleteController |  |
+| Courses | /quote/delete/:type/:id | Courses\Controller\QuoteController | delete |
+| routes.quoteDownloadController | [0-9]+ | routes.quoteDownloadController |  |
+| Courses | /quote/download/:type/:id | Courses\Controller\QuoteController | download |
+| routes.courseEventsController | [0-9]+ | routes.courseEventsController |  |
+| Courses | /course-events[/:courseId] | Courses\Controller\CourseEventController | index |
+| Courses | /course-events/new[/:courseId] | Courses\Controller\CourseEventController | new |
+| Courses | /course-events/edit/:id[/:courseId] | Courses\Controller\CourseEventController | edit |
+| Courses | /course-events/delete/:id[/:courseId] | Courses\Controller\CourseEventController | delete |
 | Courses | /resources[/:action] | Courses\Controller\ResourceController | N/A |
 | Courses | /resources[/:processResult] | Courses\Controller\ResourceController | index |
 | Courses | /resources/:courseId[/:processResult] | Courses\Controller\ResourceController | index |
@@ -62,12 +88,13 @@
 | Courses | /resources/delete/:id/:courseId | Courses\Controller\ResourceController | delete |
 | Courses | /resources/download/:id | Courses\Controller\ResourceController | download |
 | Courses | /courses[/:action] | Courses\Controller\CourseController | N/A |
-| Courses | /courses/calendar | Courses\Controller\CourseController | calendar |
+| Courses | /courses/calendar[/:token] | Courses\Controller\CourseController | calendar |
 | Courses | /courses/pending/:id | Courses\Controller\CourseController | pending |
 | Courses | /courses/approve/:id | Courses\Controller\CourseController | approve |
+| Courses | /courses/disapprove/:id | Courses\Controller\CourseController | disapprove |
 | Courses | /courses/instructor-calendar | Courses\Controller\CourseController | instructorCalendar |
 | Courses | /courses/instructor-training | Courses\Controller\CourseController | instructorTraining |
-| Courses | /courses/more/:id | Courses\Controller\CourseController | more |
+| Courses | /courses/more/:id[/:courseEventId] | Courses\Controller\CourseController | more |
 | Courses | /courses/enroll/:id | Courses\Controller\CourseController | enroll |
 | Courses | /courses/leave/:id | Courses\Controller\CourseController | leave |
 | Courses | /courses/edit/:id | Courses\Controller\CourseController | edit |
@@ -84,14 +111,18 @@
 | Courses | /courses/exam/request/decline[/:id] | Courses\Controller\ExamController | decline |
 | Courses | /courses/exam/tvtc/accept[/:id] | Courses\Controller\ExamController | tvtcAccept |
 | Courses | /courses/exam/tvtc/decline[/:id] | Courses\Controller\ExamController | tvtcDecline |
-| Courses | /courses/vote[/:courseId] | Courses\Controller\CourseController | vote |
+| Courses | /courses/vote/:courseEventId | Courses\Controller\CourseController | vote |
 | Courses | /courses/outlines[/:courseId] | Courses\Controller\OutlineController | index |
+| Courses | /courses/mycourses | Courses\Controller\CourseController | myCourses |
+| Courses | /courses/outlines/generate-pdf/:id | Courses\Controller\OutlineController | generatePdf |
 | Versioning | /version[/:action] | Versioning\Controller\VersionController | N/A |
 | Versioning | /version/restore/:redirect/:id | Versioning\Controller\VersionController | restore |
 | Versioning | /version/delete/:redirect/:id | Versioning\Controller\VersionController | delete |
 | System | /system/settings[/:action] | System\Controller\SettingsController | N/A |
 | System | /system/settings/edit/:id | System\Controller\SettingsController | edit |
 | System | /system/settings/delete/:id | System\Controller\SettingsController | delete |
+| Translation | /trans/index | Translation\Controller\IndexController | index |
+| Translation | /trans/setlocale/:locale | Translation\Controller\IndexController | setLocale |
 | Question2Answer | /q2a | N/A | N/A |
 
 ***
