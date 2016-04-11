@@ -8,3 +8,8 @@ php public/index.php queue doctrine default --start --timeout=60
 php public/index.php quoteCleanup
 ````
 * Clean up cancelled quotes
+
+````
+php public/index.php courseEventsNotify
+````
+* Send periodic notifications to course events' subscribers
