@@ -13,3 +13,13 @@ php public/index.php quoteCleanup
 php public/index.php courseEventsNotify
 ````
 * Send periodic notifications to course events' subscribers
+
+
+
+* Update TVTC Status each day 
+
+   * php public/index.php updateTvtcStatus
+
+* update the expiration flag of organization meta
+
+   * php public/index.php updateExpirationFlag
