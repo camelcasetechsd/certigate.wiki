@@ -34,3 +34,19 @@ Adding helpers to mustache configuration needs to be changed . This is happening
 - For each helper , a new class will be created following similar to this class ( Translation\Helper\TranslatorHelper ) 
 - We will add the available helpers ( classes ) in a config array in module.config.php file in CustomMustache .
 The array will be key to value , while the key is the mustache key and the value is the class name 
+
+Replace Phinx with doctrine
+===========================
+We are [Phinx](https://github.com/robmorgan/phinx) for seeding database , but it lacks a lot of features , and it has a lot of problems 
+It will be good if use doctrine migrations instead , for the seeds and for tracking the database schema changes 
+
+Unit Testing / Behat Testing
+============================
+TBD
+
+Open Auth 
+=========
+TBD
+
+ACL
+===
