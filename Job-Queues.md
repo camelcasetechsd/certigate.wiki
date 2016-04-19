@@ -14,12 +14,12 @@ php public/index.php courseEventsNotify
 ````
 * Send periodic notifications to course events' subscribers
 
-
-
+````
+    php public/index.php updateTvtcStatus
+````
 * Update TVTC Status each day 
 
-   * php public/index.php updateTvtcStatus
-
+````
+    php public/index.php updateExpirationFlag
+````
 * update the expiration flag of organization meta
-
-   * php public/index.php updateExpirationFlag
