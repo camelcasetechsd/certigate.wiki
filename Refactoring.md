@@ -37,8 +37,12 @@ The array will be key to value , while the key is the mustache key and the value
 
 Replace Phinx with doctrine
 ===========================
-We are [Phinx](https://github.com/robmorgan/phinx) for seeding database , but it lacks a lot of features , and it has a lot of problems 
+We are using [Phinx](https://github.com/robmorgan/phinx) for seeding database , but it lacks a lot of features , and it has a lot of problems 
 It will be good if use doctrine migrations instead , for the seeds and for tracking the database schema changes 
+
+ACL
+===
+TBD
 
 Unit Testing / Behat Testing
 ============================
@@ -47,6 +51,3 @@ TBD
 Open Auth 
 =========
 TBD
-
-ACL
-===
