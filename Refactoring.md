@@ -38,15 +38,30 @@ The array will be key to value , while the key is the mustache key and the value
 Replace Phinx with doctrine
 ===========================
 We are using [Phinx](https://github.com/robmorgan/phinx) for seeding database , but it lacks a lot of features , and it has a lot of problems 
-It will be good if use doctrine migrations instead , for the seeds and for tracking the database schema changes 
+It will be good if use [doctrine migrations](https://github.com/doctrine/migrations) instead , for the seeds and for tracking the database schema changes 
 
 ACL
 ===
-TBD
+Right now , there are a lot of redundant code mainly in the controllers checking on the roles or the privileges , while this should be achieved through Zend Acl package and CertigateAcl module .
+We need to add a new Service which have the following static methods 
 
-Unit Testing / Behat Testing
-============================
-TBD
+```
+/**
+* Checks if the already logged in user has admin role or not 
+*/
+function isAdmin()
+
+/**
+* Check if the already logged in user is able to perform this action or not 
+* If $route is null , it will retrieve the current route
+*/
+function can($route = null)
+
+/**
+* Retrieve the details of the logged in user ( id , email ... )
+*/
+function userDetails()
+```
 
 Open Auth 
 =========
