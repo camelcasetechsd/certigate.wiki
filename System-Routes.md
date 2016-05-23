@@ -8,10 +8,11 @@
 | DefaultModule | /contact-us | DefaultModule\Controller\ContactUsController | index |
 | DefaultModule | /noaccess | DefaultModule\Controller\ErrorController | noaccess |
 | DefaultModule | /noagreement/:id/:role | DefaultModule\Controller\ErrorController | noAgreement |
-| DefaultModule | /resource_not_found | DefaultModule\Controller\ErrorController | resourceNotFound |
+| DefaultModule | /resource_not_found[/:message] | DefaultModule\Controller\ErrorController | resourceNotFound |
 | DefaultModule | /general-resources | DefaultModule\Controller\IndexController | generalResources |
 | DefaultModule | /general-resources/download[/:filename] | DefaultModule\Controller\IndexController | download |
 | DefaultModule | /no-organization-users | DefaultModule\Controller\ErrorController | noOrganizationUsers |
+| DefaultModule | /test | DefaultModule\Controller\IndexController | test |
 | CMS | /cms/page[/:action] | CMS\Controller\PageController | N/A |
 | CMS | /cms/page/history/:id | CMS\Controller\PageController | history |
 | CMS | /cms/page/edit/:id | CMS\Controller\PageController | edit |
@@ -46,7 +47,7 @@
 | Organizations | /organization-users[/:action] | Organizations\Controller\OrganizationUsersController | N/A |
 | Organizations | /organization-users/:organizationId | Organizations\Controller\OrganizationUsersController | index |
 | Organizations | /organization-users/new/:organizationId | Organizations\Controller\OrganizationUsersController | new |
-| Organizations | /organization-users/edit/:organizationId | Organizations\Controller\OrganizationUsersController | edit |
+| Organizations | /organization-users/edit/:id/:organizationId | Organizations\Controller\OrganizationUsersController | edit |
 | Organizations | /organization-users/delete/:organizationId | Organizations\Controller\OrganizationUsersController | delete |
 | Organizations | /organizations | Organizations\Controller\OrganizationsController | index |
 | Organizations | /organizations/pending/:id | Organizations\Controller\OrganizationsController | pending |
@@ -74,6 +75,8 @@
 | Courses | /course-events/new[/:courseId] | Courses\Controller\CourseEventController | new |
 | Courses | /course-events/edit/:id[/:courseId] | Courses\Controller\CourseEventController | edit |
 | Courses | /course-events/delete/:id[/:courseId] | Courses\Controller\CourseEventController | delete |
+| Courses | /course-events/add-calendar | Courses\Controller\CourseEventController | addCalendarEvent |
+| Courses | /course-event-subscription/alert-subscribe/:id | Courses\Controller\CourseEventSubscriptionController | alertSubscribe |
 | Courses | /resources[/:action] | Courses\Controller\ResourceController | N/A |
 | Courses | /resources[/:processResult] | Courses\Controller\ResourceController | index |
 | Courses | /resources/:courseId[/:processResult] | Courses\Controller\ResourceController | index |
@@ -89,7 +92,7 @@
 | Courses | /courses/approve/:id | Courses\Controller\CourseController | approve |
 | Courses | /courses/disapprove/:id | Courses\Controller\CourseController | disapprove |
 | Courses | /courses/instructor-calendar | Courses\Controller\CourseController | instructorCalendar |
-| Courses | /courses/instructor-training | Courses\Controller\CourseController | instructorTraining |
+| Courses | /courses/instructor-training[/:token] | Courses\Controller\CourseController | instructorTraining |
 | Courses | /courses/more/:id[/:courseEventId] | Courses\Controller\CourseController | more |
 | Courses | /courses/enroll/:id | Courses\Controller\CourseController | enroll |
 | Courses | /courses/leave/:id | Courses\Controller\CourseController | leave |
@@ -101,6 +104,7 @@
 | Courses | /courses/evaluation[/:courseId] | Courses\Controller\CourseController | evaluation |
 | Courses | /courses/evaluation/new[/:courseId] | Courses\Controller\CourseController | newEvaluation |
 | Courses | /courses/evaluation/edit[/:courseId] | Courses\Controller\CourseController | editEvaluation |
+| Courses | /courses/exam/proctors/:id | Courses\Controller\ExamController | proctors |
 | Courses | /courses/exam/book | Courses\Controller\ExamController | book |
 | Courses | /courses/exam/requests | Courses\Controller\ExamController | requests |
 | Courses | /courses/exam/request/accept[/:id] | Courses\Controller\ExamController | accept |
@@ -117,8 +121,22 @@
 | System | /system/settings[/:action] | System\Controller\SettingsController | N/A |
 | System | /system/settings/edit/:id | System\Controller\SettingsController | edit |
 | System | /system/settings/delete/:id | System\Controller\SettingsController | delete |
+| IssueTracker | /issues | IssueTracker\Controller\IssueTrackerController | index |
+| IssueTracker | /issues/new | IssueTracker\Controller\IssueTrackerController | new |
+| IssueTracker | /issues/view[/:issueId] | IssueTracker\Controller\IssueTrackerController | view |
+| IssueTracker | /issues/close[/:issueId] | IssueTracker\Controller\IssueTrackerController | close |
+| IssueTracker | /issues/reopen[/:issueId] | IssueTracker\Controller\IssueTrackerController | reopen |
+| IssueTracker | /issues/delete[/:issueId] | IssueTracker\Controller\IssueTrackerController | delete |
+| IssueTracker | /issues/categories | IssueTracker\Controller\IssueController | categories |
+| IssueTracker | /issues/categories/new | IssueTracker\Controller\IssueController | newCategory |
+| IssueTracker | /issues/categories/edit[/:issueId] | IssueTracker\Controller\IssueController | editCategory |
+| IssueTracker | /issues/categories/remove[/:issueId] | IssueTracker\Controller\IssueController | removeCategory |
+| IssueTracker | /issues/comments/edit[/:issueId[/:commentId]] | IssueTracker\Controller\CommentController | edit |
+| IssueTracker | /issues/comments/remove[/:issueId[/:commentId]] | IssueTracker\Controller\CommentController | remove |
 | Translation | /trans/index | Translation\Controller\IndexController | index |
 | Translation | /trans/setlocale/:locale | Translation\Controller\IndexController | setLocale |
+| Chat | /chat | Chat\Controller\ChatController | startChat |
+| Chat | /chat/minimize | Chat\Controller\ChatController | minimizeChat |
 | Question2Answer | /q2a | N/A | N/A |
 
 ***
