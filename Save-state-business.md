@@ -2,6 +2,7 @@
 * User can return his saved version if he tried to create organization similar in type with the saved one
 * User must insert at least organization commercial name  (English && Arabic) 
 * if name already exists it will cause alert (back end)
+* creator will be added automatically as organization user 
 * all validation are ignored in save state cause it's after all a demo data (not validated) yet 
 * dates (to avoid format validation ) & organization users & attachments values are set to null ... they can be added later
 
