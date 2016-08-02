@@ -1,4 +1,5 @@
 ## How does it work ?
+
 1.serialize all fields and send it with ajax request 
 2.save it as normal organization with status = 4 with the creator id  
 3.in case user wants to create new organization
