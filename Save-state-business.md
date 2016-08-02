@@ -24,5 +24,4 @@
 1. First you just need to fill organization commercial name Ar&En and other values needed except attachments and dates 
 2. Then save your dummy organization using save state button , then you will see your organization's types (ATC && ATP as state saved in /organization/myorganizations --- other types always active)
 3. Whenever you have the data needed you may start adding your organization license data (ATP 0r ATC ) from **Renew** button in my organization OR assign users to your organizations from **Manage users** button in my organizations , no matter which way you go first but you should do both to validate the organization   
-4. Congratulations you've just updated your license and your users , Now just press **Edit** button of any organization you've just updated then update it for the last time it will automatically validate your organization (if you are admin ) or make it waits for admin approval (if you are user)
-  
+4. Congratulations you've just updated your license and your users , Now your organization is valid waiting for admin approval (if creator is user )  or already active (if creator is admin)
